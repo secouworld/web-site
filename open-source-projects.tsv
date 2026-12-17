@@ -11,3 +11,87 @@ radio	AzuraCast	https://github.com/AzuraCast/AzuraCast	https://www.azuracast.com
 religion	ChurchCRM	https://github.com/ChurchCRM/CRM	https://churchcrm.io	MIT	https://github.com/ChurchCRM/CRM/blob/master/LICENSE	https://api.github.com/repos/ChurchCRM/CRM/license	2026-12-17
 recherche	OpenSearch	https://github.com/opensearch-project/OpenSearch	https://opensearch.org/docs/latest/opensearch/index/	Apache-2.0	https://github.com/opensearch-project/OpenSearch/blob/main/LICENSE.txt	https://api.github.com/repos/opensearch-project/OpenSearch/license	2026-12-17
 configuration	chezmoi	https://github.com/twpayne/chezmoi	https://www.chezmoi.io	MIT	https://github.com/twpayne/chezmoi/blob/master/LICENSE	https://api.github.com/repos/twpayne/chezmoi/license	2026-12-17
+administration-publique	OpenFisca Core	https://github.com/openfisca/openfisca-core		AGPL-3.0	https://api.github.com/repos/openfisca/openfisca-core/license	https://api.github.com/repos/openfisca/openfisca-core/license	2026-12-17
+aeronautique-espace	FreeCAD	https://github.com/FreeCAD/FreeCAD		LGPL-2.1	https://api.github.com/repos/FreeCAD/FreeCAD/license	https://api.github.com/repos/FreeCAD/FreeCAD/license	2026-12-17
+agriculture-peche-foret	farmOS	https://github.com/farmOS/farmOS		GPL-2.0	https://api.github.com/repos/farmOS/farmOS/license	https://api.github.com/repos/farmOS/farmOS/license	2026-12-17
+apps-android	F-Droid client	https://github.com/f-droid/fdroidclient		GPL-3.0	https://api.github.com/repos/f-droid/fdroidclient/license	https://api.github.com/repos/f-droid/fdroidclient/license	2026-12-17
+apps-android-pc	F-Droid client	https://github.com/f-droid/fdroidclient		GPL-3.0	https://api.github.com/repos/f-droid/fdroidclient/license	https://api.github.com/repos/f-droid/fdroidclient/license	2026-12-17
+apps-android-pc	Krita	https://github.com/KDE/krita		GPL-3.0	https://api.github.com/repos/KDE/krita/license	https://api.github.com/repos/KDE/krita/license	2026-12-17
+apps-pc	Krita	https://github.com/KDE/krita		GPL-3.0	https://api.github.com/repos/KDE/krita/license	https://api.github.com/repos/KDE/krita/license	2026-12-17
+apps-pc	calibre	https://github.com/kovidgoyal/calibre		GPL-3.0	https://api.github.com/repos/kovidgoyal/calibre/license	https://api.github.com/repos/kovidgoyal/calibre/license	2026-12-17
+artisanat-metiers-art	ERPNext	https://github.com/frappe/erpnext		GPL-3.0	https://api.github.com/repos/frappe/erpnext/license	https://api.github.com/repos/frappe/erpnext/license	2026-12-17
+artisanat-metiers-art	FreeCAD	https://github.com/FreeCAD/FreeCAD		LGPL-2.1	https://api.github.com/repos/FreeCAD/FreeCAD/license	https://api.github.com/repos/FreeCAD/FreeCAD/license	2026-12-17
+autre-divers	BookStack	https://github.com/BookStackApp/BookStack		MIT	https://api.github.com/repos/BookStackApp/BookStack/license	https://api.github.com/repos/BookStackApp/BookStack/license	2026-12-17
+autre-divers	MkDocs	https://github.com/mkdocs/mkdocs		BSD-2-Clause	https://api.github.com/repos/mkdocs/mkdocs/license	https://api.github.com/repos/mkdocs/mkdocs/license	2026-12-17
+btp-construction	FreeCAD	https://github.com/FreeCAD/FreeCAD		LGPL-2.1	https://api.github.com/repos/FreeCAD/FreeCAD/license	https://api.github.com/repos/FreeCAD/FreeCAD/license	2026-12-17
+categorie-conseille	F-Droid client	https://github.com/f-droid/fdroidclient		GPL-3.0	https://api.github.com/repos/f-droid/fdroidclient/license	https://api.github.com/repos/f-droid/fdroidclient/license	2026-12-17
+commerce-crypto	Saleor	https://github.com/saleor/saleor		BSD-3-Clause	https://api.github.com/repos/saleor/saleor/license	https://api.github.com/repos/saleor/saleor/license	2026-12-17
+commerce-crypto	rotki	https://github.com/rotki/rotki		AGPL-3.0	https://api.github.com/repos/rotki/rotki/license	https://api.github.com/repos/rotki/rotki/license	2026-12-17
+commerce-electronique	Saleor	https://github.com/saleor/saleor		BSD-3-Clause	https://api.github.com/repos/saleor/saleor/license	https://api.github.com/repos/saleor/saleor/license	2026-12-17
+commerce-vente	Saleor	https://github.com/saleor/saleor		BSD-3-Clause	https://api.github.com/repos/saleor/saleor/license	https://api.github.com/repos/saleor/saleor/license	2026-12-17
+crypto-etf	rotki	https://github.com/rotki/rotki		AGPL-3.0	https://api.github.com/repos/rotki/rotki/license	https://api.github.com/repos/rotki/rotki/license	2026-12-17
+documentation-autre	MkDocs	https://github.com/mkdocs/mkdocs		BSD-2-Clause	https://api.github.com/repos/mkdocs/mkdocs/license	https://api.github.com/repos/mkdocs/mkdocs/license	2026-12-17
+documentation-autre	BookStack	https://github.com/BookStackApp/BookStack		MIT	https://api.github.com/repos/BookStackApp/BookStack/license	https://api.github.com/repos/BookStackApp/BookStack/license	2026-12-17
+education-enseignement	Moodle	https://github.com/moodle/moodle		GPL-3.0	https://api.github.com/repos/moodle/moodle/license	https://api.github.com/repos/moodle/moodle/license	2026-12-17
+emulateurs	RetroArch	https://github.com/libretro/RetroArch		GPL-3.0	https://api.github.com/repos/libretro/RetroArch/license	https://api.github.com/repos/libretro/RetroArch/license	2026-12-17
+emulation-arcade	RetroArch	https://github.com/libretro/RetroArch		GPL-3.0	https://api.github.com/repos/libretro/RetroArch/license	https://api.github.com/repos/libretro/RetroArch/license	2026-12-17
+emulation-atari	Stella	https://github.com/stella-emu/stella		GPL-2.0	https://api.github.com/repos/stella-emu/stella/license	https://api.github.com/repos/stella-emu/stella/license	2026-12-17
+emulation-multi	RetroArch	https://github.com/libretro/RetroArch		GPL-3.0	https://api.github.com/repos/libretro/RetroArch/license	https://api.github.com/repos/libretro/RetroArch/license	2026-12-17
+emulation-neogeo	RetroArch	https://github.com/libretro/RetroArch		GPL-3.0	https://api.github.com/repos/libretro/RetroArch/license	https://api.github.com/repos/libretro/RetroArch/license	2026-12-17
+emulation-nintendo	RetroArch	https://github.com/libretro/RetroArch		GPL-3.0	https://api.github.com/repos/libretro/RetroArch/license	https://api.github.com/repos/libretro/RetroArch/license	2026-12-17
+emulation-playstation	PCSX2	https://github.com/PCSX2/pcsx2		GPL-3.0	https://api.github.com/repos/PCSX2/pcsx2/license	https://api.github.com/repos/PCSX2/pcsx2/license	2026-12-17
+emulation-sega	RetroArch	https://github.com/libretro/RetroArch		GPL-3.0	https://api.github.com/repos/libretro/RetroArch/license	https://api.github.com/repos/libretro/RetroArch/license	2026-12-17
+emulation-xbox	RetroArch	https://github.com/libretro/RetroArch		GPL-3.0	https://api.github.com/repos/libretro/RetroArch/license	https://api.github.com/repos/libretro/RetroArch/license	2026-12-17
+energie-environnement	openHAB Core	https://github.com/openhab/openhab-core		EPL-2.0	https://api.github.com/repos/openhab/openhab-core/license	https://api.github.com/repos/openhab/openhab-core/license	2026-12-17
+espace-astronomie	Stellarium	https://github.com/Stellarium/stellarium		GPL-2.0	https://api.github.com/repos/Stellarium/stellarium/license	https://api.github.com/repos/Stellarium/stellarium/license	2026-12-17
+espace-occultisme	Stellarium	https://github.com/Stellarium/stellarium		GPL-2.0	https://api.github.com/repos/Stellarium/stellarium/license	https://api.github.com/repos/Stellarium/stellarium/license	2026-12-17
+films-videos	Jellyfin	https://github.com/jellyfin/jellyfin		GPL-2.0	https://api.github.com/repos/jellyfin/jellyfin/license	https://api.github.com/repos/jellyfin/jellyfin/license	2026-12-17
+films-videos	PeerTube	https://github.com/Chocobozzz/PeerTube		AGPL-3.0	https://api.github.com/repos/Chocobozzz/PeerTube/license	https://api.github.com/repos/Chocobozzz/PeerTube/license	2026-12-17
+films-videotheque	Jellyfin	https://github.com/jellyfin/jellyfin		GPL-2.0	https://api.github.com/repos/jellyfin/jellyfin/license	https://api.github.com/repos/jellyfin/jellyfin/license	2026-12-17
+finance-compta	ERPNext	https://github.com/frappe/erpnext		GPL-3.0	https://api.github.com/repos/frappe/erpnext/license	https://api.github.com/repos/frappe/erpnext/license	2026-12-17
+hardware-electronique	KiCad	https://github.com/KiCad/kicad-source-mirror		GPL-3.0	https://api.github.com/repos/KiCad/kicad-source-mirror/license	https://api.github.com/repos/KiCad/kicad-source-mirror/license	2026-12-17
+hotellerie-restauration-tourisme	ERPNext	https://github.com/frappe/erpnext		GPL-3.0	https://api.github.com/repos/frappe/erpnext/license	https://api.github.com/repos/frappe/erpnext/license	2026-12-17
+ia-machine-learning	scikit-learn	https://github.com/scikit-learn/scikit-learn		BSD-3-Clause	https://api.github.com/repos/scikit-learn/scikit-learn/license	https://api.github.com/repos/scikit-learn/scikit-learn/license	2026-12-17
+ia-machine-learning	JupyterLab	https://github.com/jupyterlab/jupyterlab		BSD-3-Clause	https://api.github.com/repos/jupyterlab/jupyterlab/license	https://api.github.com/repos/jupyterlab/jupyterlab/license	2026-12-17
+immobilier	ERPNext	https://github.com/frappe/erpnext		GPL-3.0	https://api.github.com/repos/frappe/erpnext/license	https://api.github.com/repos/frappe/erpnext/license	2026-12-17
+industrie-manufacturing	ERPNext	https://github.com/frappe/erpnext		GPL-3.0	https://api.github.com/repos/frappe/erpnext/license	https://api.github.com/repos/frappe/erpnext/license	2026-12-17
+informatique-numerique	NetBox	https://github.com/netbox-community/netbox		Apache-2.0	https://api.github.com/repos/netbox-community/netbox/license	https://api.github.com/repos/netbox-community/netbox/license	2026-12-17
+ingenierie-architecture	FreeCAD	https://github.com/FreeCAD/FreeCAD		LGPL-2.1	https://api.github.com/repos/FreeCAD/FreeCAD/license	https://api.github.com/repos/FreeCAD/FreeCAD/license	2026-12-17
+justice-droit	OpenFisca Core	https://github.com/openfisca/openfisca-core		AGPL-3.0	https://api.github.com/repos/openfisca/openfisca-core/license	https://api.github.com/repos/openfisca/openfisca-core/license	2026-12-17
+livres-bibliotheque	calibre	https://github.com/kovidgoyal/calibre		GPL-3.0	https://api.github.com/repos/kovidgoyal/calibre/license	https://api.github.com/repos/kovidgoyal/calibre/license	2026-12-17
+livres-musique	calibre	https://github.com/kovidgoyal/calibre		GPL-3.0	https://api.github.com/repos/kovidgoyal/calibre/license	https://api.github.com/repos/kovidgoyal/calibre/license	2026-12-17
+livres-musique	Navidrome	https://github.com/navidrome/navidrome		GPL-3.0	https://api.github.com/repos/navidrome/navidrome/license	https://api.github.com/repos/navidrome/navidrome/license	2026-12-17
+maritime-fluvial	OpenCPN	https://github.com/OpenCPN/OpenCPN		GPL-2.0	https://api.github.com/repos/OpenCPN/OpenCPN/license	https://api.github.com/repos/OpenCPN/OpenCPN/license	2026-12-17
+marketing-publicite	Matomo	https://github.com/matomo-org/matomo		GPL-3.0	https://api.github.com/repos/matomo-org/matomo/license	https://api.github.com/repos/matomo-org/matomo/license	2026-12-17
+media-communication-arts	Krita	https://github.com/KDE/krita		GPL-3.0	https://api.github.com/repos/KDE/krita/license	https://api.github.com/repos/KDE/krita/license	2026-12-17
+media-communication-arts	PeerTube	https://github.com/Chocobozzz/PeerTube		AGPL-3.0	https://api.github.com/repos/Chocobozzz/PeerTube/license	https://api.github.com/repos/Chocobozzz/PeerTube/license	2026-12-17
+mobile-applications	F-Droid client	https://github.com/f-droid/fdroidclient		GPL-3.0	https://api.github.com/repos/f-droid/fdroidclient/license	https://api.github.com/repos/f-droid/fdroidclient/license	2026-12-17
+mobile-applications	Firefox for Android (Fenix)	https://github.com/mozilla-mobile/fenix		MPL-2.0	https://api.github.com/repos/mozilla-mobile/fenix/license	https://api.github.com/repos/mozilla-mobile/fenix/license	2026-12-17
+multimedia-graphisme	Krita	https://github.com/KDE/krita		GPL-3.0	https://api.github.com/repos/KDE/krita/license	https://api.github.com/repos/KDE/krita/license	2026-12-17
+musique-audiotheque	Navidrome	https://github.com/navidrome/navidrome		GPL-3.0	https://api.github.com/repos/navidrome/navidrome/license	https://api.github.com/repos/navidrome/navidrome/license	2026-12-17
+occulte-esoterisme	Stellarium	https://github.com/Stellarium/stellarium		GPL-2.0	https://api.github.com/repos/Stellarium/stellarium/license	https://api.github.com/repos/Stellarium/stellarium/license	2026-12-17
+outils-scripts	chezmoi	https://github.com/twpayne/chezmoi		MIT	https://api.github.com/repos/twpayne/chezmoi/license	https://api.github.com/repos/twpayne/chezmoi/license	2026-12-17
+radio-webradio	AzuraCast	https://github.com/AzuraCast/AzuraCast		AGPL-3.0	https://api.github.com/repos/AzuraCast/AzuraCast/license	https://api.github.com/repos/AzuraCast/AzuraCast/license	2026-12-17
+radio-webradio	Icecast Server	https://github.com/xiph/Icecast-Server		GPL-2.0	https://api.github.com/repos/xiph/Icecast-Server/license	https://api.github.com/repos/xiph/Icecast-Server/license	2026-12-17
+recherche-science	JupyterLab	https://github.com/jupyterlab/jupyterlab		BSD-3-Clause	https://api.github.com/repos/jupyterlab/jupyterlab/license	https://api.github.com/repos/jupyterlab/jupyterlab/license	2026-12-17
+recherche-veille	OpenSearch	https://github.com/opensearch-project/OpenSearch		Apache-2.0	https://api.github.com/repos/opensearch-project/OpenSearch/license	https://api.github.com/repos/opensearch-project/OpenSearch/license	2026-12-17
+religion-spiritualite	ChurchCRM	https://github.com/ChurchCRM/CRM		MIT	https://api.github.com/repos/ChurchCRM/CRM/license	https://api.github.com/repos/ChurchCRM/CRM/license	2026-12-17
+reseaux-sociaux	PeerTube	https://github.com/Chocobozzz/PeerTube		AGPL-3.0	https://api.github.com/repos/Chocobozzz/PeerTube/license	https://api.github.com/repos/Chocobozzz/PeerTube/license	2026-12-17
+rh-recrutement	OrangeHRM	https://github.com/orangehrm/orangehrm		GPL-3.0	https://api.github.com/repos/orangehrm/orangehrm/license	https://api.github.com/repos/orangehrm/orangehrm/license	2026-12-17
+sante-medical	OpenEMR	https://github.com/openemr/openemr		GPL-3.0	https://api.github.com/repos/openemr/openemr/license	https://api.github.com/repos/openemr/openemr/license	2026-12-17
+securite-defense	OpenSCAP	https://github.com/OpenSCAP/openscap		LGPL-2.1	https://api.github.com/repos/OpenSCAP/openscap/license	https://api.github.com/repos/OpenSCAP/openscap/license	2026-12-17
+securite-reseau	Greenbone Community Edition scanner	https://github.com/greenbone/openvas-scanner		GPL-2.0	https://api.github.com/repos/greenbone/openvas-scanner/license	https://api.github.com/repos/greenbone/openvas-scanner/license	2026-12-17
+services-personne-social	CiviCRM	https://github.com/civicrm/civicrm-core		AGPL-3.0	https://api.github.com/repos/civicrm/civicrm-core/license	https://api.github.com/repos/civicrm/civicrm-core/license	2026-12-17
+sites-web	Hugo	https://github.com/gohugoio/hugo		Apache-2.0	https://api.github.com/repos/gohugoio/hugo/license	https://api.github.com/repos/gohugoio/hugo/license	2026-12-17
+sites-web	MkDocs	https://github.com/mkdocs/mkdocs		BSD-2-Clause	https://api.github.com/repos/mkdocs/mkdocs/license	https://api.github.com/repos/mkdocs/mkdocs/license	2026-12-17
+sport-loisir	wger Workout Manager	https://github.com/wger-project/wger		AGPL-3.0	https://api.github.com/repos/wger-project/wger/license	https://api.github.com/repos/wger-project/wger/license	2026-12-17
+systeme-os	OpenSCAP	https://github.com/OpenSCAP/openscap		LGPL-2.1	https://api.github.com/repos/OpenSCAP/openscap/license	https://api.github.com/repos/OpenSCAP/openscap/license	2026-12-17
+tele-guide	XMLTV	https://github.com/XMLTV/xmltv		GPL-2.0	https://api.github.com/repos/XMLTV/xmltv/license	https://api.github.com/repos/XMLTV/xmltv/license	2026-12-17
+tele-radio	XMLTV	https://github.com/XMLTV/xmltv		GPL-2.0	https://api.github.com/repos/XMLTV/xmltv/license	https://api.github.com/repos/XMLTV/xmltv/license	2026-12-17
+tele-radio	AzuraCast	https://github.com/AzuraCast/AzuraCast		AGPL-3.0	https://api.github.com/repos/AzuraCast/AzuraCast/license	https://api.github.com/repos/AzuraCast/AzuraCast/license	2026-12-17
+telechargement	aria2	https://github.com/aria2/aria2		GPL-2.0	https://api.github.com/repos/aria2/aria2/license	https://api.github.com/repos/aria2/aria2/license	2026-12-17
+transport-logistique	OSRM	https://github.com/Project-OSRM/osrm-backend		BSD-2-Clause	https://api.github.com/repos/Project-OSRM/osrm-backend/license	https://api.github.com/repos/Project-OSRM/osrm-backend/license	2026-12-17
+videos-platforme	PeerTube	https://github.com/Chocobozzz/PeerTube		AGPL-3.0	https://api.github.com/repos/Chocobozzz/PeerTube/license	https://api.github.com/repos/Chocobozzz/PeerTube/license	2026-12-17
+web-site	Hugo	https://github.com/gohugoio/hugo		Apache-2.0	https://api.github.com/repos/gohugoio/hugo/license	https://api.github.com/repos/gohugoio/hugo/license	2026-12-17
+pays-du-monde	Countries dataset	https://github.com/mledoze/countries		ODbL-1.0 (données)	https://opendatacommons.org/licenses/odbl/1-0/	https://opendatacommons.org/licenses/odbl/1-0/	2026-12-17
+politique	Secouworld — Politique	https://github.com/secouworld/politique		MIT	https://github.com/secouworld/politique/blob/main/LICENSE	https://github.com/secouworld/politique/blob/main/LICENSE	2026-12-17

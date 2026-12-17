@@ -11,8 +11,9 @@ Portail statique Boxshelf permettant d’explorer les projets Secouworld par cat
 ## Fonctions disponibles
 
 - Navigation interactive entre les catégories et les dépôts Secouworld.
-- Références open source affichées au clic, avec leur licence et les liens officiels.
+- Références open source affichées au clic pour les grandes catégories et les 71 rubriques détaillées, avec licence, date de vérification et liens officiels.
 - Références et sources de vérification consignées dans `open-source-projects.tsv`; les données utilisées par la page sont dans `open-source-projects.js`.
+- Les rubriques sans projet dédié vérifié signalent explicitement cette limite; une référence voisine n’est pas présentée comme une solution spécialisée.
 
 ## Structure
 
