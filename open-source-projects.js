@@ -936,290 +936,290 @@ window.openSourceProjects = Object.freeze({
 window.repositoryStatus = Object.freeze({
     "Secouba-diedhiou": {
         "visibility": "public",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "administration-publique": {
         "visibility": "public",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "aeronautique-espace": {
         "visibility": "public",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "agriculture-peche-foret": {
         "visibility": "public",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "apps-android": {
         "visibility": "absent",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "apps-android-pc": {
         "visibility": "absent",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "apps-pc": {
         "visibility": "absent",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "artisanat-metiers-art": {
         "visibility": "public",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "autre-divers": {
         "visibility": "absent",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "btp-construction": {
         "visibility": "public",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "categorie-conseille": {
         "visibility": "absent",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "commerce-crypto": {
         "visibility": "absent",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "commerce-electronique": {
         "visibility": "absent",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "commerce-vente": {
         "visibility": "public",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "configuration": {
-        "visibility": "absent",
-        "checkedOn": "2026-12-17"
+        "visibility": "public",
+        "checkedOn": "2026-12-18"
     },
     "crypto-etf": {
         "visibility": "absent",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "documentation-autre": {
         "visibility": "absent",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "education-enseignement": {
         "visibility": "public",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "emulateurs": {
-        "visibility": "absent",
-        "checkedOn": "2026-12-17"
+        "visibility": "public",
+        "checkedOn": "2026-12-18"
     },
     "emulation-arcade": {
-        "visibility": "absent",
-        "checkedOn": "2026-12-17"
+        "visibility": "public",
+        "checkedOn": "2026-12-18"
     },
     "emulation-atari": {
-        "visibility": "absent",
-        "checkedOn": "2026-12-17"
+        "visibility": "public",
+        "checkedOn": "2026-12-18"
     },
     "emulation-multi": {
         "visibility": "absent",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "emulation-neogeo": {
-        "visibility": "absent",
-        "checkedOn": "2026-12-17"
+        "visibility": "public",
+        "checkedOn": "2026-12-18"
     },
     "emulation-nintendo": {
-        "visibility": "absent",
-        "checkedOn": "2026-12-17"
+        "visibility": "public",
+        "checkedOn": "2026-12-18"
     },
     "emulation-playstation": {
-        "visibility": "absent",
-        "checkedOn": "2026-12-17"
+        "visibility": "public",
+        "checkedOn": "2026-12-18"
     },
     "emulation-sega": {
-        "visibility": "absent",
-        "checkedOn": "2026-12-17"
+        "visibility": "public",
+        "checkedOn": "2026-12-18"
     },
     "emulation-xbox": {
-        "visibility": "absent",
-        "checkedOn": "2026-12-17"
+        "visibility": "public",
+        "checkedOn": "2026-12-18"
     },
     "energie-environnement": {
         "visibility": "public",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "espace-astronomie": {
         "visibility": "absent",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "espace-occultisme": {
         "visibility": "absent",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "films-videos": {
         "visibility": "absent",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "films-videotheque": {
         "visibility": "absent",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "finance-compta": {
         "visibility": "public",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "hardware-electronique": {
         "visibility": "absent",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "hotellerie-restauration-tourisme": {
         "visibility": "public",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "ia-machine-learning": {
         "visibility": "absent",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "immobilier": {
         "visibility": "public",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "industrie-manufacturing": {
         "visibility": "public",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "informatique-numerique": {
         "visibility": "public",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "ingenierie-architecture": {
         "visibility": "public",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "justice-droit": {
         "visibility": "public",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "livres-bibliotheque": {
         "visibility": "absent",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "livres-musique": {
         "visibility": "absent",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "maritime-fluvial": {
         "visibility": "public",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "marketing-publicite": {
         "visibility": "public",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "media-communication-arts": {
         "visibility": "public",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "mobile-applications": {
         "visibility": "absent",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "multimedia-graphisme": {
         "visibility": "absent",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "musique-audiotheque": {
         "visibility": "absent",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "occulte-esoterisme": {
         "visibility": "absent",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "outils-scripts": {
-        "visibility": "absent",
-        "checkedOn": "2026-12-17"
+        "visibility": "public",
+        "checkedOn": "2026-12-18"
     },
     "pays-du-monde": {
         "visibility": "public",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "politique": {
         "visibility": "public",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "radio-webradio": {
         "visibility": "absent",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "recherche-science": {
         "visibility": "public",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "recherche-veille": {
         "visibility": "absent",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "religion-spiritualite": {
         "visibility": "public",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "reseaux-sociaux": {
         "visibility": "absent",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "rh-recrutement": {
         "visibility": "public",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "sante-medical": {
         "visibility": "public",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "securite-defense": {
         "visibility": "public",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "securite-reseau": {
         "visibility": "absent",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "services-personne-social": {
         "visibility": "public",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "sites-web": {
         "visibility": "absent",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "sport-loisir": {
         "visibility": "public",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "systeme-os": {
         "visibility": "absent",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "tele-guide": {
         "visibility": "absent",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "tele-radio": {
         "visibility": "absent",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "telechargement": {
         "visibility": "absent",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "transport-logistique": {
         "visibility": "public",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "videos-platforme": {
         "visibility": "absent",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     },
     "web-site": {
         "visibility": "public",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18"
     }
 });
