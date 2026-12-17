@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Secouworld Boxshelf — Explorez tous les métiers, consoles et catégories dans un univers interactif en 3D.">
+    <meta name="author" content="Secouworld">
+    <title>Secouworld Boxshelf — Univers Interactif</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        orbitron: ['Orbitron', 'monospace'],
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            500: '#0ea5e9',
+                            600: '#0284c7',
+                            700: '#0369a1',
+                            900: '#0c4a6e',
+                        },
+                        dark: {
+                            850: '#0b1120',
+                            900: '#020617',
+                            950: '#000307',
+                        },
+                        neon: {
+                            blue: '#00f3ff',
+                            purple: '#bc13fe',
+                            pink: '#ff0055',
+                            green: '#0aff00',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        /* Hide scrollbar */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #020617; }
+        ::-webkit-scrollbar-thumb { background: #0ea5e9; border-radius: 3px; }
+        
+        /* CRT scanline effect */
+        .scanlines {
+            background: linear-gradient(
+                to bottom,
+                rgba(255,255,255,0),
+                rgba(255,255,255,0) 50%,
+                rgba(0,0,0,0.1) 50%,
+                rgba(0,0,0,0.1)
+            );
+            background-size: 100% 4px;
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            pointer-events: none;
+            z-index: 50;
+        }
+        
+        /* Vignette */
+        .vignette {
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: radial-gradient(circle, transparent 20%, #020617 90%);
+            pointer-events: none;
+            z-index: 45;
+        }
+        
+        /* Box 3D hover */
+        .shelf-box {
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .shelf-box:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 0 20px rgba(14, 165, 233, 0.4);
+        }
+        
+        /* Glitch text */
+        @keyframes glitch {
+            0% { transform: translate(0); }
+            20% { transform: translate(-2px, 2px); }
+            40% { transform: translate(-2px, -2px); }
+            60% { transform: translate(2px, 2px); }
+            80% { transform: translate(2px, -2px); }
+            100% { transform: translate(0); }
+        }
+        .glitch-text {
+            animation: glitch 2s infinite;
+        }
+        
+        /* Pulse border */
+        @keyframes pulse-border {
+            0% { box-shadow: 0 0 0 0 rgba(14, 165, 233, 0.7); }
+            70% { box-shadow: 0 0 0 10px rgba(14, 165, 233, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(14, 165, 233, 0); }
+        }
+        .selected-box {
+            animation: pulse-border 2s infinite;
+            border: 2px solid #0ea5e9 !important;
+            box-shadow: 0 0 30px rgba(14, 165, 233, 0.6);
+        }
+        
+        /* Modal backdrop blur */
+        .modal-backdrop {
+            backdrop-filter: blur(8px);
+            background: rgba(2, 6, 23, 0.85);
+        }
+        
+        /* Noise texture */
+        .noise {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            pointer-events: none;
+            z-index: 60;
+            opacity: 0.03;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.5'/%3E%3C/svg%3E");
+        }
+    </style>
+</head>
+<body class="bg-dark-950 text-gray-100 font-sans overflow-hidden selection:bg-brand-500 selection:text-white">
+
+    <!-- Noise overlay -->
+    <div class="noise"></div>
+    
+    <!-- Scanlines & Vignette -->
+    <div class="scanlines"></div>
+    <div class="vignette"></div>
+
+    <!-- Header / HUD -->
+    <header class="fixed top-0 left-0 right-0 z-40 p-4 flex justify-between items-start pointer-events-none">
+        <div class="pointer-events-auto flex items-center gap-3">
+            <div class="w-10 h-10 bg-brand-600 rounded-lg flex items-center justify-center shadow-lg shadow-brand-500/40 border border-brand-400/30">
+                <i class="fa-solid fa-layer-group text-white text-sm"></i>
+            </div>
+            <div>
+                <h1 class="text-xl font-orbitron font-bold text-white tracking-wider glitch-text">SECOUWORLD</h1>
+                <p class="text-xs text-brand-400 font-bold tracking-widest uppercase">BOXSHELF UNIVERSE</p>
+            </div>
+        </div>
+        
+        <div class="pointer-events-auto flex items-center gap-4 text-xs font-orbitron">
+            <div class="flex items-center gap-2 bg-dark-900/80 backdrop-blur border border-brand-500/30 px-3 py-1 rounded">
+                <span id="clock" class="text-brand-400">00:00:00</span>
+            </div>
+            <button onclick="toggleMode()" class="text-brand-400 hover:text-brand-300 transition-colors">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+            <button onclick="openDonation()" class="bg-brand-600 hover:bg-brand-500 text-white px-3 py-1 rounded text-xs font-bold shadow-lg shadow-brand-500/30 transition-all">
+                <i class="fa-solid fa-heart"></i> DON
+            </button>
+        </div>
+    </header>
+
+    <!-- Main 3D Room -->
+    <main class="relative h-screen w-full perspective-1000" id="mainRoom">
+        
+        <!-- Room walls -->
+        <div class="absolute inset-0 w-full h-full bg-gradient-to-b from-dark-900 via-dark-850 to-dark-950">
+            <!-- Floor grid -->
+            <div class="absolute bottom-0 left-0 right-0 h-64 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGRlZnM+PHBhdHRlcm4gaWQ9ImcibiIgd2lkdGg9IjQwIiBoZWlnaHQ9IjQwIiBwYXR0ZXJuVW5pdHM9InVzZXJTcGFjZU9uVXNlIj48cmVjdCB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIGZpbGw9IiMwNzA3MDciLz48cGF0aCBkPSJNNCA0IEgwVjBONCA0IEg0VjAiIHN0cm9rZT0iIzExMTExMSIgc3Ryb2tlLXdpZHRoPSIxIi8+PC9wYXR0ZXJuPjwvZGVmcz48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ1cmwoI2dbYikiIC8+PC9zdmc+')] opacity-30 pointer-events-none"></div>
+        </div>
+
+        <!-- Shelf Container -->
+        <div id="shelfContainer" class="absolute inset-0 flex items-center justify-center perspective-1500">
+            
+            <!-- Shelf Wall -->
+            <div id="shelfWall" class="relative w-[900px] h-[500px] bg-dark-900/60 backdrop-blur-sm border-2 border-brand-500/20 rounded-2xl shadow-2xl shadow-black/50 transform rotate-x-[15deg] perspective-[800px]">
+                
+                <!-- Top Shelf -->
+                <div class="absolute top-8 left-8 right-8 h-20 border-b border-brand-500/30 bg-dark-850/40">
+                    <div class="absolute bottom-0 left-0 right-0 h-1 bg-brand-500/20"></div>
+                    <div class="flex gap-2 p-3">
+                        <!-- Boxes on top shelf -->
+                        <div class="shelf-box group relative w-24 h-16 bg-gradient-to-b from-dark-700 to-dark-900 border border-brand-400/50 rounded-lg flex flex-col items-center justify-center cursor-pointer shadow-lg" onclick="enterCategory('metiers', 'Métiers')">
+                            <div class="w-10 h-10 bg-brand-500/20 rounded flex items-center justify-center mb-1 group-hover:bg-brand-500 transition-colors">
+                                <i class="fa-solid fa-briefcase text-brand-400 text-xs group-hover:text-white"></i>
+                            </div>
+                            <span class="text-xs font-bold text-white truncate" title="Métiers">Métiers</span>
+                        </div>
+                        <div class="shelf-box group relative w-24 h-16 bg-gradient-to-b from-dark-700 to-dark-900 border border-purple-500/50 rounded-lg flex flex-col items-center justify-center cursor-pointer shadow-lg" onclick="enterCategory('consoles', 'Consoles')">
+                            <div class="w-10 h-10 bg-purple-500/20 rounded flex items-center justify-center mb-1 group-hover:bg-purple-500 transition-colors">
+                                <i class="fa-solid fa-gamepad text-purple-400 text-xs group-hover:text-white"></i>
+                            </div>
+                            <span class="text-xs font-bold text-white truncate" title="Consoles">Consoles</span>
+                        </div>
+                        <div class="shelf-box group relative w-24 h-16 bg-gradient-to-b from-dark-700 to-dark-900 border border-green-500/50 rounded-lg flex flex-col items-center justify-center cursor-pointer shadow-lg" onclick="enterCategory('domaines', 'Domaines')">
+                            <div class="w-10 h-10 bg-green-500/20 rounded flex items-center justify-center mb-1 group-hover:bg-green-500 transition-colors">
+                                <i class="fa-solid fa-code text-green-400 text-xs group-hover:text-white"></i>
+                            </div>
+                            <span class="text-xs font-bold text-white truncate" title="Domaines">Domaines</span>
+                        </div>
+                        <div class="shelf-box group relative w-24 h-16 bg-gradient-to-b from-dark-700 to-dark-900 border border-orange-500/50 rounded-lg flex flex-col items-center justify-center cursor-pointer shadow-lg" onclick="enterCategory('commerce', 'Commerce & Crypto')">
+                            <div class="w-10 h-10 bg-orange-500/20 rounded flex items-center justify-center mb-1 group-hover:bg-orange-500 transition-colors">
+                                <i class="fa-solid fa-shopping-cart text-orange-400 text-xs group-hover:text-white"></i>
+                            </div>
+                            <span class="text-xs font-bold text-white truncate" title="Commerce">Commerce</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Middle Shelf -->
+                <div class="absolute top-36 left-8 right-8 h-24 border-b border-brand-500/30 bg-dark-850/40">
+                    <div class="absolute bottom-0 left-0 right-0 h-1 bg-brand-500/20"></div>
+                    <div class="flex gap-2 p-3">
+                        <div class="shelf-box group relative w-24 h-20 bg-gradient-to-b from-dark-700 to-dark-900 border border-pink-500/50 rounded-lg flex flex-col items-center justify-center cursor-pointer shadow-lg" onclick="enterCategory('medias', 'Médias & Divertissement')">
+                            <div class="w-10 h-10 bg-pink-500/20 rounded flex items-center justify-center mb-1 group-hover:bg-pink-500 transition-colors">
+                                <i class="fa-solid fa-film text-pink-400 text-xs group-hover:text-white"></i>
+                            </div>
+                            <span class="text-xs font-bold text-white truncate" title="Médias">Médias</span>
+                        </div>
+                        <div class="shelf-box group relative w-24 h-20 bg-gradient-to-b from-dark-700 to-dark-900 border border-indigo-500/50 rounded-lg flex flex-col items-center justify-center cursor-pointer shadow-lg" onclick="enterCategory('reseaux', 'Réseaux & Sites')">
+                            <div class="w-10 h-10 bg-indigo-500/20 rounded flex items-center justify-center mb-1 group-hover:bg-indigo-500 transition-colors">
+                                <i class="fa-solid fa-globe text-indigo-400 text-xs group-hover:text-white"></i>
+                            </div>
+                            <span class="text-xs font-bold text-white truncate" title="Réseaux">Réseaux</span>
+                        </div>
+                        <div class="shelf-box group relative w-24 h-20 bg-gradient-to-b from-dark-700 to-dark-900 border border-gray-500/50 rounded-lg flex flex-col items-center justify-center cursor-pointer shadow-lg" onclick="enterCategory('autre', 'Autre & Divers')">
+                            <div class="w-10 h-10 bg-gray-500/20 rounded flex items-center justify-center mb-1 group-hover:bg-gray-500 transition-colors">
+                                <i class="fa-solid fa-layer-group text-gray-400 text-xs group-hover:text-white"></i>
+                            </div>
+                            <span class="text-xs font-bold text-white truncate" title="Autre">Autre</span>
+                        </div>
+                        <div class="shelf-box group relative w-24 h-20 bg-gradient-to-b from-dark-700 to-dark-900 border border-yellow-500/50 rounded-lg flex flex-col items-center justify-center cursor-pointer shadow-lg" onclick="enterCategory('espace', 'Espace & Occulte')">
+                            <div class="w-10 h-10 bg-yellow-500/20 rounded flex items-center justify-center mb-1 group-hover:bg-yellow-500 transition-colors">
+                                <i class="fa-solid fa-moon text-yellow-400 text-xs group-hover:text-white"></i>
+                            </div>
+                            <span class="text-xs font-bold text-white truncate" title="Espace">Espace</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bottom Shelf -->
+                <div class="absolute bottom-8 left-8 right-8 h-28 border-t border-brand-500/30 bg-dark-850/40">
+                    <div class="absolute top-0 left-0 right-0 h-1 bg-brand-500/20"></div>
+                    <div class="flex gap-2 p-3">
+                        <div class="shelf-box group relative w-24 h-22 bg-gradient-to-b from-dark-700 to-dark-900 border border-brand-500/50 rounded-lg flex flex-col items-center justify-center cursor-pointer shadow-lg" onclick="enterCategory('radio', 'Télé & Radio')">
+                            <div class="w-10 h-10 bg-brand-500/20 rounded flex items-center justify-center mb-1 group-hover:bg-brand-500 transition-colors">
+                                <i class="fa-solid fa-radio text-brand-400 text-xs group-hover:text-white"></i>
+                            </div>
+                            <span class="text-xs font-bold text-white truncate" title="Télé & Radio">Télé Radio</span>
+                        </div>
+                        <div class="shelf-box group relative w-24 h-22 bg-gradient-to-b from-dark-700 to-dark-900 border border-red-500/50 rounded-lg flex flex-col items-center justify-center cursor-pointer shadow-lg" onclick="enterCategory('religion', 'Religion & Spiritualité')">
+                            <div class="w-10 h-10 bg-red-500/20 rounded flex items-center justify-center mb-1 group-hover:bg-red-500 transition-colors">
+                                <i class="fa-solid fa-pray text-red-400 text-xs group-hover:text-white"></i>
+                            </div>
+                            <span class="text-xs font-bold text-white truncate" title="Religion">Religion</span>
+                        </div>
+                        <div class="shelf-box group relative w-24 h-22 bg-gradient-to-b from-dark-700 to-dark-900 border border-cyan-500/50 rounded-lg flex flex-col items-center justify-center cursor-pointer shadow-lg" onclick="enterCategory('recherche', 'Recherche & Veille')">
+                            <div class="w-10 h-10 bg-cyan-500/20 rounded flex items-center justify-center mb-1 group-hover:bg-cyan-500 transition-colors">
+                                <i class="fa-solid fa-search text-cyan-400 text-xs group-hover:text-white"></i>
+                            </div>
+                            <span class="text-xs font-bold text-white truncate" title="Recherche">Recherche</span>
+                        </div>
+                        <div class="shelf-box group relative w-24 h-22 bg-gradient-to-b from-dark-700 to-dark-900 border border-emerald-500/50 rounded-lg flex flex-col items-center justify-center cursor-pointer shadow-lg" onclick="enterCategory('configuration', 'Configuration')">
+                            <div class="w-10 h-10 bg-emerald-500/20 rounded flex items-center justify-center mb-1 group-hover:bg-emerald-500 transition-colors">
+                                <i class="fa-solid fa-cog text-emerald-400 text-xs group-hover:text-white"></i>
+                            </div>
+                            <span class="text-xs font-bold text-white truncate" title="Configuration">Config</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Navigation hint -->
+        <div class="absolute bottom-12 left-1/2 -translate-x-1/2 text-xs text-gray-400 font-orbitron tracking-widest animate-pulse">
+            CLIQUEZ SUR UNE BOÎTE POUR ENTRER DANS LA CATÉGORIE
+        </div>
+    </main>
+
+    <!-- Category Modal -->
+    <div id="categoryModal" class="modal-backdrop fixed inset-0 z-50 hidden flex flex-col">
+        <!-- Modal Header -->
+        <div class="flex items-center justify-between p-4 border-b border-brand-500/30 bg-dark-900/90 backdrop-blur">
+            <div class="flex items-center gap-3">
+                <button onclick="closeCategory()" class="hover:text-brand-400 transition-colors">
+                    <i class="fa-solid fa-arrow-left text-xl"></i>
+                </button>
+                <h2 id="modalTitle" class="text-lg font-orbitron font-bold text-white">Catégorie</h2>
+            </div>
+            <div class="flex items-center gap-2">
+                <span id="modalItemCount" class="text-xs text-brand-400 bg-brand-500/20 px-2 py-1 rounded border border-brand-500/30">0 items</span>
+                <button onclick="openDonation()" class="text-xs bg-brand-600 text-white px-3 py-1 rounded hover:bg-brand-500 transition-colors">
+                    <i class="fa-solid fa-heart"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Modal Content -->
+        <div class="flex-1 overflow-y-auto p-6 space-y-6" id="modalContent">
+            <!-- Content injected by JS -->
+        </div>
+    </div>
+
+    <!-- Donation Modal -->
+    <div id="donationModal" class="modal-backdrop fixed inset-0 z-50 hidden flex items-center justify-center">
+        <div class="bg-dark-900 border-2 border-brand-500/50 rounded-2xl p-8 max-w-md w-full shadow-2xl shadow-brand-500/20">
+            <div class="flex items-center justify-between mb-6">
+                <h3 class="text-xl font-orbitron font-bold text-white">❤️ Soutenir Secouworld</h3>
+                <button onclick="closeDonation()" class="text-gray-400 hover:text-white">
+                    <i class="fa-solid fa-times text-xl"></i>
+                </button>
+            </div>
+            <p class="text-gray-400 text-sm mb-8">Votre don aide à maintenir cette plateforme universelle couvrant tous les métiers, consoles et catégories.</p>
+            
+            <div class="grid grid-cols-2 gap-4 mb-8">
+                <button onclick="selectDonation('PayPal')" class="donation-option bg-dark-800 border border-brand-500/30 p-4 rounded-xl hover:border-brand-500 hover:bg-brand-500/10 transition-all text-center">
+                    <div class="w-10 h-10 bg-blue-500/20 rounded-lg flex items-center justify-center text-blue-400 mb-2 mx-auto">
+                        <i class="fa-brands fa-paypal text-lg"></i>
+                    </div>
+                    <div class="text-sm font-bold text-white">PayPal</div>
+                    <div class="text-xs text-gray-500">Sécurisé</div>
+                </button>
+                <button onclick="selectDonation('Crypto')" class="donation-option bg-dark-800 border border-brand-500/30 p-4 rounded-xl hover:border-brand-500 hover:bg-brand-500/10 transition-all text-center">
+                    <div class="w-10 h-10 bg-orange-500/20 rounded-lg flex items-center justify-center text-orange-400 mb-2 mx-auto">
+                        <i class="fa-solid fa-bitcoin-sign text-lg"></i>
+                    </div>
+                    <div class="text-sm font-bold text-white">Crypto & ETF</div>
+                    <div class="text-xs text-gray-500">BTC, ETH, USDT</div>
+                </button>
+            </div>
+            
+            <div class="space-y-3">
+                <div class="flex justify-between text-sm">
+                    <span class="text-gray-400">Montant suggéré :</span>
+                    <span class="text-brand-400 font-bold">5€ / 10€ / 25€</span>
+                </div>
+                <button onclick="alert('Redirection vers PayPal...')" class="w-full bg-brand-600 hover:bg-brand-500 text-white py-3 rounded-xl font-bold shadow-lg shadow-brand-500/30 transition-all">
+                    Faire un don maintenant
+                </button>
+            </div>
+            
+            <p class="mt-6 text-xs text-gray-500 text-center">Ou contactez-nous : contact@secouworld.dev</p>
+        </div>
+    </div>
+
+    <script>
+        // Clock
+        function updateClock() {
+            const now = new Date();
+            document.getElementById('clock').textContent = now.toLocaleTimeString('fr-FR', { hour12: false });
+        }
+        setInterval(updateClock, 1000);
+        updateClock();
+
+        // Category data
+        const categories = {
+            metiers: {
+                title: '👔 Tous les Métiers',
+                items: [
+                    { name: 'Santé & Médical', desc: 'Médecin, Infirmier, Pharmacien, Dentiste', link: 'sante-medical' },
+                    { name: 'Éducation & Enseignement', desc: 'Professeur, Directeur, Formateur', link: 'education-enseignement' },
+                    { name: 'Justice & Droit', desc: 'Avocat, Juge, Notaire, Huissier', link: 'justice-droit' },
+                    { name: 'Administration', desc: 'Agent administratif, Maire, Douanier', link: 'administration-publique' },
+                    { name: 'Finance & Comptabilité', desc: 'Comptable, Auditeur, Trésorier', link: 'finance-compta' },
+                    { name: 'Commerce & Vente', desc: 'Vendeur, Caissier, Commercial', link: 'commerce-vente' },
+                    { name: 'Industrie & Manufacturing', desc: 'Ouvrier, Régleur, Quality manager', link: 'industrie-manufacturing' },
+                    { name: 'BTP & Construction', desc: 'Maçon, Électricien, Architecte', link: 'btp-construction' },
+                    { name: 'Transport & Logistique', desc: 'Chauffeur, Magasinier, Logisticien', link: 'transport-logistique' },
+                    { name: 'Agriculture, Pêche, Forêt', desc: 'Agriculteur, Éleveur, Viticulteur', link: 'agriculture-peche-foret' },
+                    { name: 'Énergie & Environnement', desc: 'Technicien éolien, Éboueur', link: 'energie-environnement' },
+                    { name: 'Informatique & Numérique', desc: 'Développeur, Sysadmin, Cybersécurité', link: 'informatique-numerique' },
+                    { name: 'Média, Communication, Arts', desc: 'Journaliste, Graphiste, Musicien', link: 'media-communication-arts' },
+                    { name: 'Hôtellerie, Restauration, Tourisme', desc: 'Réceptionniste, Serveur, Chef cuisinier', link: 'hotellerie-restauration-tourisme' },
+                    { name: 'Services à la personne & Social', desc: 'Aide à domicile, Assistant social', link: 'services-personne-social' },
+                    { name: 'Sécurité, Défense, Police, Pompier', desc: 'Policier, Pompier, Gendarme', link: 'securite-defense' },
+                    { name: 'Recherche & Science', desc: 'Chercheur, Ingénieur de recherche', link: 'recherche-science' },
+                    { name: 'Ingénierie & Architecture', desc: 'Ingénieur, Urbaniste, Géomètre', link: 'ingenierie-architecture' },
+                    { name: 'Immobilier', desc: 'Agent immobilier, Syndic', link: 'immobilier' },
+                    { name: 'RH & Recrutement', desc: 'Chargé de recrutement, Responsable RH', link: 'rh-recrutement' },
+                    { name: 'Marketing & Publicité', desc: 'Chef de produit, Community manager', link: 'marketing-publicite' },
+                    { name: 'Artisanat & Métiers d\'art', desc: 'Cordonnier, Bijoutier, Céramiste', link: 'artisanat-metiers-art' },
+                    { name: 'Sport & Loisir', desc: 'Entraîneur, Arbitre, Gérant de salle', link: 'sport-loisir' },
+                    { name: 'Religion & Spiritualité', desc: 'Prêtre, Pasteur, Imam, Rabbin', link: 'religion-spiritualite' },
+                    { name: 'Aéronautique & Espace', desc: 'Pilote, Contrôleur aérien, Astronaute', link: 'aeronautique-espace' },
+                    { name: 'Maritime & Fluvial', desc: 'Marin, Capitaine, Pêcheur maritime', link: 'maritime-fluvial' },
+                ]
+            },
+            consoles: {
+                title: '🎮 Toutes les Consoles',
+                items: [
+                    { name: 'Nintendo', desc: 'NES, SNES, N64, Switch, Switch 2...', link: 'emulation-nintendo' },
+                    { name: 'PlayStation', desc: 'PS1, PS2, PS3, PS4, PS5, PSP, Vita', link: 'emulation-playstation' },
+                    { name: 'Xbox', desc: 'Xbox, 360, One, Series X/S', link: 'emulation-xbox' },
+                    { name: 'Sega', desc: 'Master System, Genesis, Saturn, Dreamcast', link: 'emulation-sega' },
+                    { name: 'Atari', desc: '2600, 7800, Jaguar, Lynx', link: 'emulation-atari' },
+                    { name: 'NeoGeo', desc: 'AES, MVS, NeoGeo Pocket', link: 'emulation-neogeo' },
+                    { name: 'Arcade', desc: 'MAME, bornes d\'arcade', link: 'emulation-arcade' },
+                    { name: 'Multi-systèmes', desc: 'RetroArch, Hookshot', link: 'emulation-multi' },
+                ]
+            },
+            domaines: {
+                title: '💻 Domaines Informatiques',
+                items: [
+                    { name: 'Web / Site', desc: 'Site statique HTML/CSS/JS', link: 'web-site' },
+                    { name: 'Outils / Scripts', desc: 'PowerShell, Bash, Python', link: 'outils-scripts' },
+                    { name: 'Système / OS', desc: 'Windows, Linux, macOS', link: 'systeme-os' },
+                    { name: 'Multimédia / Graphisme', desc: 'Vidéo, photo, 3D, audio', link: 'multimedia-graphisme' },
+                    { name: 'Sécurité / Réseau', desc: 'Pare-feu, VPN, pentest', link: 'securite-reseau' },
+                    { name: 'Mobile / Applications', desc: 'Android, iOS, cross-platform', link: 'mobile-applications' },
+                    { name: 'IA / Machine Learning', desc: 'Modèles LLM, fine-tuning', link: 'ia-machine-learning' },
+                    { name: 'Hardware / Électronique', desc: 'Arduino, ESP32, Raspberry Pi', link: 'hardware-electronique' },
+                ]
+            },
+            commerce: {
+                title: '🛒 Commerce & Crypto',
+                items: [
+                    { name: 'Commerce Électronique', desc: 'E-commerce, retail, marketplace', link: 'commerce-electronique' },
+                    { name: 'Crypto & ETF', desc: 'Trading, portefeuille, suivi des cours', link: 'crypto-etf' },
+                ]
+            },
+            medias: {
+                title: '🎬 Médias & Divertissement',
+                items: [
+                    { name: 'Films / Vidéothèque', desc: 'Catalogage, streaming personnel', link: 'films-videotheque' },
+                    { name: 'Vidéos / Plateforme', desc: 'Montage vidéo, diffusion', link: 'videos-platforme' },
+                    { name: 'Livres / Bibliothèque', desc: 'Bibliothèque numérique, liseuse', link: 'livres-bibliotheque' },
+                    { name: 'Musique / Audiothèque', desc: 'Bibliothèque audio, playlist', link: 'musique-audiotheque' },
+                ]
+            },
+            reseaux: {
+                title: '🌐 Réseaux & Sites',
+                items: [
+                    { name: 'Sites web', desc: 'CMS, hébergement, constructeur', link: 'sites-web' },
+                    { name: 'Réseaux sociaux', desc: 'Gestion, publication, analytics', link: 'reseaux-sociaux' },
+                    { name: 'Configuration', desc: 'Dotfiles, configs système, setup', link: 'configuration' },
+                    { name: 'Catégorie Conseillé', desc: 'Recommandations, tops, guides', link: 'categorie-conseille' },
+                    { name: 'Pays du monde', desc: 'Infos pays, drapeaux, devises, codes ISO', link: 'pays-du-monde' },
+                ]
+            },
+            autre: {
+                title: '📦 Autre & Divers',
+                items: [
+                    { name: 'Espace & Astronomie', desc: 'Astronomie, satellite, observation', link: 'espace-astronomie' },
+                    { name: 'Occulte & Ésotérisme', desc: 'Tarot, astrologie, voyance', link: 'occulte-esoterisme' },
+                    { name: 'Religion (approfondi)', desc: 'Gestion de paroisse, dons, liturgie', link: 'religion-spiritualite' },
+                    { name: 'Recherche & Veille', desc: 'Moteur de recherche, scraping', link: 'recherche-veille' },
+                    { name: 'Autre / Divers', desc: 'Non classé, ressources diverses', link: 'autre-divers' },
+                ]
+            },
+            espace: {
+                title: '🌠 Espace & Occulte',
+                items: [
+                    { name: 'Espace & Astronomie', desc: 'Astronomie, satellite, observation du ciel', link: 'espace-astronomie' },
+                    { name: 'Occulte & Ésotérisme', desc: 'Tarot, astrologie, voyance, occultisme', link: 'occulte-esoterisme' },
+                ]
+            },
+            radio: {
+                title: '📺 Télé & Radio',
+                items: [
+                    { name: 'Guide TV', desc: 'Programmation, replay, chaînes', link: 'tele-guide' },
+                    { name: 'Webradio', desc: 'Webradio, programmes, podcast', link: 'radio-webradio' },
+                ]
+            },
+            religion: {
+                title: '⛪ Religion & Spiritualité',
+                items: [
+                    { name: 'Gestion de paroisse', desc: 'Registres, dons, agenda liturgique', link: 'religion-spiritualite' },
+                ]
+            },
+            recherche: {
+                title: '🔍 Recherche & Veille',
+                items: [
+                    { name: 'Moteur de recherche', desc: 'Veille technologique, scraping, indexation', link: 'recherche-veille' },
+                ]
+            },
+            configuration: {
+                title: '⚙️ Configuration',
+                items: [
+                    { name: 'Dotfiles & Configs', desc: 'PowerShell, Bash, Git, setup', link: 'configuration' },
+                ]
+            }
+        };
+
+        let currentCategory = null;
+
+        function enterCategory(key, displayName) {
+            currentCategory = key;
+            const cat = categories[key];
+            const modal = document.getElementById('categoryModal');
+            const title = document.getElementById('modalTitle');
+            const count = document.getElementById('modalItemCount');
+            const content = document.getElementById('modalContent');
+            
+            title.textContent = displayName || cat.title;
+            count.textContent = cat.items.length + ' items';
+            
+            let html = '<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">';
+            cat.items.forEach(item => {
+                html += `
+                    <div class="bg-dark-800/50 border border-gray-700/50 rounded-xl p-4 hover:border-brand-500/50 hover:bg-dark-700/50 transition-all cursor-pointer group" onclick="goToLink('${item.link}')">
+                        <div class="flex items-center justify-between mb-3">
+                            <div class="w-8 h-8 bg-brand-500/20 rounded flex items-center justify-center text-brand-400 text-xs group-hover:bg-brand-500 group-hover:text-white transition-colors">
+                                <i class="fa-solid fa-box"></i>
+                            </div>
+                            <span class="text-xs text-gray-400 group-hover:text-brand-400 transition-colors">📦</span>
+                        </div>
+                        <h4 class="text-sm font-bold text-white mb-1">${item.name}</h4>
+                        <p class="text-xs text-gray-500 mb-3">${item.desc}</p>
+                        <div class="w-full bg-gray-800/50 h-1 rounded-full overflow-hidden">
+                            <div class="bg-brand-500 h-full w-1/3"></div>
+                        </div>
+                        <div class="mt-2 flex justify-between items-center">
+                            <button onclick="event.stopPropagation(); goToLink('${item.link}')" class="text-xs text-brand-400 hover:text-brand-300 underline decoration-brand-500/30">
+                                Ouvrir le dépôt →
+                            </button>
+                            <button onclick="event.stopPropagation(); openDonation()" class="text-xs text-gray-500 hover:text-brand-400">
+                                <i class="fa-solid fa-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                `;
+            });
+            html += '</div>';
+            
+            content.innerHTML = html;
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeCategory() {
+            const modal = document.getElementById('categoryModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            currentCategory = null;
+        }
+
+        function goToLink(repo) {
+            // Open GitHub repo in new tab
+            window.open(`https://github.com/secouworld/${repo}`, '_blank');
+        }
+
+        function openDonation() {
+            document.getElementById('donationModal').classList.remove('hidden');
+            document.getElementById('donationModal').classList.add('flex');
+        }
+
+        function closeDonation() {
+            document.getElementById('donationModal').classList.add('hidden');
+            document.getElementById('donationModal').classList.remove('flex');
+        }
+
+        function toggleMode() {
+            const html = document.documentElement;
+            html.classList.toggle('dark');
+        }
+
+        // Close modals on Escape
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeCategory();
+                closeDonation();
+            }
+        });
+
+        // Click outside modal to close
+        document.getElementById('categoryModal').addEventListener('click', (e) => {
+            if (e.target.id === 'categoryModal') closeCategory();
+        });
+        document.getElementById('donationModal').addEventListener('click', (e) => {
+            if (e.target.id === 'donationModal') closeDonation();
+        });
+
+        // Subtle mouse parallax for shelf
+        document.addEventListener('mousemove', (e) => {
+            const x = (window.innerWidth - e.pageX * 2) / 100;
+            const y = (window.innerHeight - e.pageY * 2) / 100;
+            const wall = document.getElementById('shelfWall');
+            wall.style.transform = `rotateX(${15 + y * 0.5}deg) rotateY(${x * 0.5}deg)`;
+        });
+    </script>
+</body>
+</html>
