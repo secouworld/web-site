@@ -5,42 +5,22 @@
 🔗 **Lien :** https://github.com/secouworld/web-site
 
 ## Description
-Projets et ressources pour la conception de sites et services web.
 
-## Domaines / Métiers / Consoles concernés
-- Développement web et sites internet
+Portail statique Boxshelf permettant d’explorer les projets Secouworld par catégorie et de consulter des références open source.
 
-## Fonctionnalités prévues
-- Pages web, navigation et intégration
+## Fonctions disponibles
 
-## Structure du dépôt
-- `docs/` : documentation associée
-- `src/` : squelette du code principal (Logiciel)
-- `scripts/` : squelette utilitaire (Utilitaires)
-- `assets/` : emplacement de ressources (Autre)
-
-## Statut
-🚧 Squelette prévu — fonctionnalités non implémentées. Synchronisé avec GITHUB_PROJECTS_SYNC.md.
-
-## Classement et suivi
-
-- **Catégorie :** Logiciel
-- **Secteur :** Nouvelles catégories consolidées — Web / Site
-- **Lien :** https://github.com/secouworld/web-site
-- **Description :** Projets et ressources pour la conception de sites et services web.
-
-## Fonctionnalités prévues
-
-- Pages web, navigation et intégration
+- Navigation interactive entre les catégories et les dépôts Secouworld.
+- Références open source affichées au clic, avec leur licence et les liens officiels.
+- Références et sources de vérification consignées dans `open-source-projects.tsv`; les données utilisées par la page sont dans `open-source-projects.js`.
 
 ## Structure
 
-- `docs/` : documentation du projet
-- `src/` : squelette logiciel prévu, le cas échéant
-- `scripts/` : squelette utilitaire prévu, le cas échéant
-- `assets/` : emplacement de ressources à ajouter, le cas échéant
+- `index.html` : application Boxshelf.
+- `open-source-projects.js` : données de référence utilisées par les modales.
+- `open-source-projects.tsv` : manifeste des projets, licences et sources.
+- `docs/archive/` : version précédente de la page, conservée.
 
-## Statut
+## Publication
 
-Squelette de démarrage uniquement; les fonctionnalités listées sont prévues et ne sont pas déclarées comme implémentées.
-Suivi central : https://github.com/secouworld/github-sync/blob/main/GITHUB_PROJECTS_SYNC.md
+GitHub Pages est configuré pour publier la branche `main` depuis la racine du dépôt.

@@ -1,0 +1,13 @@
+category	project	repository_url	project_homepage	license	license_url	evidence_url	verified_on
+metiers	ERPNext	https://github.com/frappe/erpnext	https://frappe.io/erpnext	GPL-3.0	https://github.com/frappe/erpnext/blob/develop/license.txt	https://api.github.com/repos/frappe/erpnext/license	2026-12-17
+consoles	RetroArch	https://github.com/libretro/RetroArch	https://www.libretro.com	GPL-3.0	https://github.com/libretro/RetroArch/blob/master/COPYING	https://api.github.com/repos/libretro/RetroArch/license	2026-12-17
+domaines	Visual Studio Code	https://github.com/microsoft/vscode	https://code.visualstudio.com	MIT	https://github.com/microsoft/vscode/blob/main/LICENSE.txt	https://api.github.com/repos/microsoft/vscode/license	2026-12-17
+commerce	Saleor	https://github.com/saleor/saleor	https://saleor.io	BSD-3-Clause	https://github.com/saleor/saleor/blob/main/LICENSE	https://api.github.com/repos/saleor/saleor/license	2026-12-17
+medias	Jellyfin	https://github.com/jellyfin/jellyfin	https://jellyfin.org	GPL-2.0	https://github.com/jellyfin/jellyfin/blob/master/LICENSE	https://api.github.com/repos/jellyfin/jellyfin/license	2026-12-17
+reseaux	Mastodon	https://github.com/mastodon/mastodon	https://joinmastodon.org	AGPL-3.0	https://github.com/mastodon/mastodon/blob/main/LICENSE	https://api.github.com/repos/mastodon/mastodon/license	2026-12-17
+autre	Awesome Selfhosted	https://github.com/awesome-selfhosted/awesome-selfhosted	https://awesome-selfhosted.net	CC-BY-SA-3.0	https://github.com/awesome-selfhosted/awesome-selfhosted/blob/master/LICENSE	https://raw.githubusercontent.com/awesome-selfhosted/awesome-selfhosted/master/LICENSE	2026-12-17
+espace	Stellarium	https://github.com/Stellarium/stellarium	https://stellarium.org	GPL-2.0	https://github.com/Stellarium/stellarium/blob/master/COPYING	https://api.github.com/repos/Stellarium/stellarium/license	2026-12-17
+radio	AzuraCast	https://github.com/AzuraCast/AzuraCast	https://www.azuracast.com	AGPL-3.0	https://github.com/AzuraCast/AzuraCast/blob/main/LICENSE.md	https://api.github.com/repos/AzuraCast/AzuraCast/license	2026-12-17
+religion	ChurchCRM	https://github.com/ChurchCRM/CRM	https://churchcrm.io	MIT	https://github.com/ChurchCRM/CRM/blob/master/LICENSE	https://api.github.com/repos/ChurchCRM/CRM/license	2026-12-17
+recherche	OpenSearch	https://github.com/opensearch-project/OpenSearch	https://opensearch.org/docs/latest/opensearch/index/	Apache-2.0	https://github.com/opensearch-project/OpenSearch/blob/main/LICENSE.txt	https://api.github.com/repos/opensearch-project/OpenSearch/license	2026-12-17
+configuration	chezmoi	https://github.com/twpayne/chezmoi	https://www.chezmoi.io	MIT	https://github.com/twpayne/chezmoi/blob/master/LICENSE	https://api.github.com/repos/twpayne/chezmoi/license	2026-12-17
