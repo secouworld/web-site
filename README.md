@@ -1,7 +1,7 @@
 # web-site
 
 🟦 **Catégorie :** Logiciel  
-📁 **Secteur :** Informatique — Web & Site  
+📁 **Secteur :** Nouvelles catégories consolidées — Web / Site  
 🔗 **Lien :** https://github.com/secouworld/web-site
 
 ## Description
@@ -25,7 +25,7 @@ Projets et ressources pour la conception de sites et services web.
 ## Classement et suivi
 
 - **Catégorie :** Logiciel
-- **Secteur :** Informatique — Web & Site
+- **Secteur :** Nouvelles catégories consolidées — Web / Site
 - **Lien :** https://github.com/secouworld/web-site
 - **Description :** Projets et ressources pour la conception de sites et services web.
 

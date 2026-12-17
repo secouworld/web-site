@@ -1,4 +1,4 @@
-# Informatique — Web & Site
+# Nouvelles catégories consolidées — Web / Site
 
 Projets et ressources pour la conception de sites et services web.
 
