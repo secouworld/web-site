@@ -437,6 +437,12 @@
         }
 
         card.append(anchor, domain, tag, status);
+        if (item.originalUrl) {
+          const provenance = document.createElement('p');
+          provenance.className = 'link-status';
+          provenance.textContent = `Adresse initiale : ${item.originalUrl}`;
+          card.append(provenance);
+        }
         linkList.append(card);
       }
 

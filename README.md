@@ -10,7 +10,7 @@ Les liens publics de `raccourcis/links.json` ont été relevés le 18 décembre 
 
 Les liens personnels (comptes, documents partagés, pages d’administration, coordonnées ou données de santé), les URL temporaires/signées, les redirections de paiement, les sites de téléchargement à risque et les pages internes propres au site source ont été écartés. Les vidéos restent de simples liens externes, sans intégration ni copie. Les destinations sont gérées par des tiers et leur disponibilité ou leurs conditions peuvent changer.
 
-Le 18 décembre 2026, un contrôle HTTP automatisé a obtenu 92 réponses 2xx, confirmé 9 réponses 404 après GET, relevé 12 redirections vers un autre domaine non suivies, et laissé 26 contrôles incertains ou redirections non vérifiées. Les adresses d’origine sont conservées, avec avertissements et filtre; une réponse 2xx ne vérifie ni le contenu ni la sécurité. Les liens HTTP non chiffrés sont signalés.
+Le 18 décembre 2026, un contrôle HTTP automatisé a obtenu 92 réponses 2xx, confirmé 9 réponses 404 après GET, relevé 12 redirections vers un autre domaine non suivies, et laissé 26 contrôles incertains ou redirections non vérifiées. Quatre adresses officielles actualisées ont ensuite été vérifiées et remplacées, en conservant leur adresse d’origine dans les données : le catalogue affiche désormais 96 réponses 2xx, 8 erreurs 404, 9 redirections vers un autre domaine non suivies et 26 contrôles incertains ou redirections non vérifiées. Une réponse 2xx ne vérifie ni le contenu ni la sécurité. Les liens HTTP non chiffrés sont signalés.
 
 ## Description
 

@@ -396,12 +396,13 @@
     {
       "category": "Commerce & objets",
       "title": "Netatmo",
-      "url": "https://www.netatmo.com/fr-FR/site",
+      "url": "https://www.netatmo.com/fr-fr",
       "check": {
-        "result": "erreur_404",
-        "status": 404,
-        "method": "GET"
-      }
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      },
+      "originalUrl": "https://www.netatmo.com/fr-FR/site"
     },
     {
       "category": "Commerce & objets",
@@ -859,13 +860,13 @@
     {
       "category": "Divers & ressources",
       "title": "Framasoft — logiciels libres",
-      "url": "http://www.framasoft.net/",
+      "url": "https://framasoft.org/",
       "check": {
-        "result": "redirection_autre_domaine",
-        "status": 301,
-        "method": "HEAD",
-        "destination": "framasoft.org"
-      }
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      },
+      "originalUrl": "http://www.framasoft.net/"
     },
     {
       "category": "Divers & ressources",
@@ -1364,24 +1365,24 @@
     {
       "category": "Services & démarches",
       "title": "opération tranquillité vacances (OTV)",
-      "url": "https://www.service-public.fr/particuliers/vosdroits/R43241",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/R43241",
       "check": {
-        "result": "redirection_autre_domaine",
-        "status": 301,
-        "method": "HEAD",
-        "destination": "www.service-public.gouv.fr"
-      }
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      },
+      "originalUrl": "https://www.service-public.fr/particuliers/vosdroits/R43241"
     },
     {
       "category": "Services & démarches",
       "title": "Papiers à conserver",
-      "url": "https://www.service-public.fr/particuliers/vosdroits/F19134",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19134",
       "check": {
-        "result": "redirection_autre_domaine",
-        "status": 301,
-        "method": "HEAD",
-        "destination": "www.service-public.gouv.fr"
-      }
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      },
+      "originalUrl": "https://www.service-public.fr/particuliers/vosdroits/F19134"
     },
     {
       "category": "Services & démarches",
