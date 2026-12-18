@@ -10,9 +10,11 @@ Les liens publics de `raccourcis/links.json` ont été relevés le 18 décembre 
 
 Les liens personnels (comptes, documents partagés, pages d’administration, coordonnées ou données de santé), les URL temporaires/signées, les redirections de paiement, les sites de téléchargement à risque et les pages internes propres au site source ont été écartés. Les vidéos restent de simples liens externes, sans intégration ni copie. Les destinations sont gérées par des tiers et leur disponibilité ou leurs conditions peuvent changer.
 
+Le 18 décembre 2026, un contrôle HTTP automatisé a obtenu 92 réponses 2xx, confirmé 9 réponses 404 après GET, relevé 12 redirections vers un autre domaine non suivies, et laissé 26 contrôles incertains ou redirections non vérifiées. Les adresses d’origine sont conservées, avec avertissements et filtre; une réponse 2xx ne vérifie ni le contenu ni la sécurité. Les liens HTTP non chiffrés sont signalés.
+
 ## Description
 
-Portail statique Boxshelf permettant d’explorer les projets Secouworld par catégorie et de consulter des références open source.
+Le monde de Secouworld est un portail statique permettant d’explorer les projets Secouworld par catégorie et de consulter des références open source.
 
 ## Fonctions disponibles
 
@@ -26,7 +28,7 @@ Portail statique Boxshelf permettant d’explorer les projets Secouworld par cat
 
 ## Structure
 
-- `index.html` : application Boxshelf.
+- `index.html` : application Le monde de Secouworld.
 - `raccourcis/index.html` et `raccourcis/links.json` : répertoire de raccourcis, avec recherche et filtres locaux.
 - `open-source-projects.js` : données de référence utilisées par les modales.
 - `open-source-projects.tsv` : manifeste des projets, licences et sources.

@@ -4,697 +4,1405 @@
     {
       "category": "Auto & mobilité",
       "title": "Accessoires K1600 Grand America",
-      "url": "https://www.rs-motorcyclesolutions.de/fr/bmw/k-serie/k1600-grand-america/bagagerie-623/porte-bagages-625/"
+      "url": "https://www.rs-motorcyclesolutions.de/fr/bmw/k-serie/k1600-grand-america/bagagerie-623/porte-bagages-625/",
+      "check": {
+        "result": "erreur_404",
+        "status": 404,
+        "method": "GET"
+      }
     },
     {
       "category": "Auto & mobilité",
       "title": "Activ'Route",
-      "url": "http://www.activroute.org/"
+      "url": "http://www.activroute.org/",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Auto & mobilité",
       "title": "Camp In Van",
-      "url": "http://www.campinvan.com"
+      "url": "http://www.campinvan.com",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Auto & mobilité",
       "title": "camping car-plus",
-      "url": "http://www.camping-car-plus.com/equipement-exterieur/ouvertures-portes/porte-de-coffre-et-portillons/portillons-de-service-thetford-serie-5-750-x-300-mm-2461.html"
+      "url": "http://www.camping-car-plus.com/equipement-exterieur/ouvertures-portes/porte-de-coffre-et-portillons/portillons-de-service-thetford-serie-5-750-x-300-mm-2461.html",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Auto & mobilité",
       "title": "caravane beauer3x",
-      "url": "http://beauer.fr"
+      "url": "http://beauer.fr",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Auto & mobilité",
       "title": "Carlinkit 5.0 (2air)",
-      "url": "https://autokitcarplay.com/products/carlinkit-2air-wireless-carplay-android-auto-usb-adapter"
+      "url": "https://autokitcarplay.com/products/carlinkit-2air-wireless-carplay-android-auto-usb-adapter",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Auto & mobilité",
       "title": "ClipCAR",
-      "url": "http://www.clipcar.org/clipcar.htm"
+      "url": "http://www.clipcar.org/clipcar.htm",
+      "check": {
+        "result": "redirection_autre_domaine",
+        "status": 301,
+        "method": "HEAD",
+        "destination": "www.clipcar.fr"
+      }
     },
     {
       "category": "Auto & mobilité",
       "title": "coût des réparations auto",
-      "url": "http://www.caradisiac.com/service/cout-reparations/"
+      "url": "http://www.caradisiac.com/service/cout-reparations/",
+      "check": {
+        "result": "controle_incertain",
+        "status": 410,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Auto & mobilité",
       "title": "côte La Centrale",
-      "url": "http://www.lacentrale.fr/lacote_origine.php"
+      "url": "http://www.lacentrale.fr/lacote_origine.php",
+      "check": {
+        "result": "controle_incertain",
+        "status": 403,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Auto & mobilité",
       "title": "Euroconcepts Formule \"Z\"",
-      "url": "http://www.euroconcepts.eu/projets/formule-Z"
+      "url": "http://www.euroconcepts.eu/projets/formule-Z",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Auto & mobilité",
       "title": "extremly customized Samba",
-      "url": "http://www.vwbussale.com/2014/12/extremely-modified-and-customized-vw.html"
+      "url": "http://www.vwbussale.com/2014/12/extremely-modified-and-customized-vw.html",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Auto & mobilité",
       "title": "histoire du VW combi",
-      "url": "http://www.becombi.com/histoire-du-vw-combi/"
+      "url": "http://www.becombi.com/histoire-du-vw-combi/",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Auto & mobilité",
       "title": "Histovec",
-      "url": "https://histovec.interieur.gouv.fr"
+      "url": "https://histovec.interieur.gouv.fr",
+      "check": {
+        "result": "reponse_http",
+        "status": 206,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Auto & mobilité",
       "title": "La Centrale",
-      "url": "http://www.lacentrale.fr"
+      "url": "http://www.lacentrale.fr",
+      "check": {
+        "result": "controle_incertain",
+        "status": 403,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Auto & mobilité",
       "title": "la Tiny House",
-      "url": "http://www.latinyhouse.com/"
+      "url": "http://www.latinyhouse.com/",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Auto & mobilité",
       "title": "LA TRAKTÉE",
-      "url": "https://www.vanka.fr/#traktee"
+      "url": "https://www.vanka.fr/#traktee",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Auto & mobilité",
       "title": "MàJ CarlinKit",
-      "url": "https://autokitcarplay.com/fr/blogs/carlinkit-2air/carlinkit-5-0-2air-upgrade-version-return-version-online-and-offline-methods"
+      "url": "https://autokitcarplay.com/fr/blogs/carlinkit-2air/carlinkit-5-0-2air-upgrade-version-return-version-online-and-offline-methods",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Auto & mobilité",
       "title": "PGS trailers",
-      "url": "http://www.objectif-moto.com/remorque-pgs-trailers-vacances-en-famille-et-moto-pas-forcement-incompatibles/"
+      "url": "http://www.objectif-moto.com/remorque-pgs-trailers-vacances-en-famille-et-moto-pas-forcement-incompatibles/",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Auto & mobilité",
       "title": "remorque porte-moto",
-      "url": "http://type-top-remorques.fr/fiche-22-porte-motos-rgw-500-et-rgw-600.html"
+      "url": "http://type-top-remorques.fr/fiche-22-porte-motos-rgw-500-et-rgw-600.html",
+      "check": {
+        "result": "erreur_404",
+        "status": 404,
+        "method": "GET"
+      }
     },
     {
       "category": "Auto & mobilité",
       "title": "Sealver",
-      "url": "http://www.sealver.com"
+      "url": "http://www.sealver.com",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Auto & mobilité",
       "title": "swiss RoomBox",
-      "url": "http://www.swissroombox.com/"
+      "url": "http://www.swissroombox.com/",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Auto & mobilité",
       "title": "Trail-Liner essai caravane à sellette",
-      "url": "http://www.caravane-infos.net/site/essais/tischer/150-caravane-a-sellette-tischer.html"
+      "url": "http://www.caravane-infos.net/site/essais/tischer/150-caravane-a-sellette-tischer.html",
+      "check": {
+        "result": "controle_incertain",
+        "status": 503,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Auto & mobilité",
       "title": "Vintage Camper",
-      "url": "http://www.vintagecamper.canalblog.com"
+      "url": "http://www.vintagecamper.canalblog.com",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Auto & mobilité",
       "title": "VW combi for sale",
-      "url": "http://www.vwbussale.com/"
+      "url": "http://www.vwbussale.com/",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Commerce & objets",
       "title": "123 consom mables",
-      "url": "https://www.123consommables.com/i/hp/cartouche-jet-dencre/officejet-pro-6970"
+      "url": "https://www.123consommables.com/i/hp/cartouche-jet-dencre/officejet-pro-6970",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Commerce & objets",
       "title": "AlloAlarme",
-      "url": "https://www.alloalarme.fr/"
+      "url": "https://www.alloalarme.fr/",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Commerce & objets",
       "title": "Amazon",
-      "url": "https://www.amazon.fr/"
+      "url": "https://www.amazon.fr/",
+      "check": {
+        "result": "reponse_http",
+        "status": 202,
+        "method": "GET"
+      }
     },
     {
       "category": "Commerce & objets",
       "title": "AOFLO",
-      "url": "http://www.obag.fr/"
+      "url": "http://www.obag.fr/",
+      "check": {
+        "result": "redirection_autre_domaine",
+        "status": 301,
+        "method": "HEAD",
+        "destination": "www.aoflo.com"
+      }
     },
     {
       "category": "Commerce & objets",
       "title": "Aquitaine enchères automobiles",
-      "url": "http://www.encheres-vo.com"
+      "url": "http://www.encheres-vo.com",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Commerce & objets",
       "title": "Book village",
-      "url": "https://bookvillage.app/"
+      "url": "https://bookvillage.app/",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Commerce & objets",
       "title": "DELITECH (NET+ULTRA)",
-      "url": "https://www.delitechparis.fr/fr/"
+      "url": "https://www.delitechparis.fr/fr/",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Commerce & objets",
       "title": "Dowell designer de barriques",
-      "url": "http://remidenjean.weebly.com/"
+      "url": "http://remidenjean.weebly.com/",
+      "check": {
+        "result": "reponse_http",
+        "status": 206,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Commerce & objets",
       "title": "EDEN Paris",
-      "url": "https://edone.paris/"
+      "url": "https://edone.paris/",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Commerce & objets",
       "title": "enchères",
-      "url": "http://www.interencheres.com"
+      "url": "http://www.interencheres.com",
+      "check": {
+        "result": "reponse_http",
+        "status": 206,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Commerce & objets",
       "title": "FranceToner HP Officejet Pro 6970",
-      "url": "https://www.francetoner.fr/cartouche-encre-hp-officejet-pro-6970-all-in-one.html"
+      "url": "https://www.francetoner.fr/cartouche-encre-hp-officejet-pro-6970-all-in-one.html",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Commerce & objets",
       "title": "Hagglezon comparateur",
-      "url": "https://www.hagglezon.com/"
+      "url": "https://www.hagglezon.com/",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Commerce & objets",
       "title": "LOFTBOUTIK",
-      "url": "https://www.loftboutik.com/"
+      "url": "https://www.loftboutik.com/",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Commerce & objets",
       "title": "Mes objets volés",
-      "url": "http://mes-objets-voles.fr/"
+      "url": "http://mes-objets-voles.fr/",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Commerce & objets",
       "title": "Myha® par Domethic System",
-      "url": "https://www.domethic-system.com/"
+      "url": "https://www.domethic-system.com/",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Commerce & objets",
       "title": "Netatmo",
-      "url": "https://www.netatmo.com/fr-FR/site"
+      "url": "https://www.netatmo.com/fr-FR/site",
+      "check": {
+        "result": "erreur_404",
+        "status": 404,
+        "method": "GET"
+      }
     },
     {
       "category": "Commerce & objets",
       "title": "Showroom Privé.com",
-      "url": "https://www.showroomprive.com/accueil.aspx"
+      "url": "https://www.showroomprive.com/accueil.aspx",
+      "check": {
+        "result": "reponse_http",
+        "status": 206,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Commerce & objets",
       "title": "Vélos volés",
-      "url": "http://www.velos-objets-decouverts-33.fr"
+      "url": "http://www.velos-objets-decouverts-33.fr",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Construction & habitat",
       "title": "acobat",
-      "url": "http://www.acobat.fr/"
+      "url": "http://www.acobat.fr/",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Construction & habitat",
       "title": "ALKERN confort+",
-      "url": "http://www.alkern.fr/produits-pages-batiments/confort-plus.html"
+      "url": "http://www.alkern.fr/produits-pages-batiments/confort-plus.html",
+      "check": {
+        "result": "redirection_non_verifiee",
+        "status": 301,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Construction & habitat",
       "title": "atmotique",
-      "url": "http://www.atmotique.com/"
+      "url": "http://www.atmotique.com/",
+      "check": {
+        "result": "controle_incertain",
+        "status": "error",
+        "method": "HEAD"
+      }
     },
     {
       "category": "Construction & habitat",
       "title": "AutoCalSol configurateur solaire",
-      "url": "https://autocalsol.ines-solaire.org/etude/configuration/"
+      "url": "https://autocalsol.ines-solaire.org/etude/configuration/",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Construction & habitat",
       "title": "Bouyer Leroux thermo+",
-      "url": "http://www.bouyer-leroux.com/web2/p220_bgv-thermo-.html"
+      "url": "http://www.bouyer-leroux.com/web2/p220_bgv-thermo-.html",
+      "check": {
+        "result": "erreur_404",
+        "status": 404,
+        "method": "GET"
+      }
     },
     {
       "category": "Construction & habitat",
       "title": "béton ciré",
-      "url": "http://www.d2d.fr/video-de-coulage-bc.html"
+      "url": "http://www.d2d.fr/video-de-coulage-bc.html",
+      "check": {
+        "result": "erreur_404",
+        "status": 404,
+        "method": "GET"
+      }
     },
     {
       "category": "Construction & habitat",
       "title": "Bétons décoratifs",
-      "url": "https://www.betonsdecoratifs.com/15-beton-matrice"
+      "url": "https://www.betonsdecoratifs.com/15-beton-matrice",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Construction & habitat",
       "title": "cadastre",
-      "url": "http://www.cadastre.gouv.fr"
+      "url": "http://www.cadastre.gouv.fr",
+      "check": {
+        "result": "reponse_http",
+        "status": 206,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Construction & habitat",
       "title": "cadastre data",
-      "url": "https://cadastre.data.gouv.fr/"
+      "url": "https://cadastre.data.gouv.fr/",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Construction & habitat",
       "title": "Calculateur de frais d'acquisition",
-      "url": "https://www.immobilier.notaires.fr/fr/frais-de-notaire"
+      "url": "https://www.immobilier.notaires.fr/fr/frais-de-notaire",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Construction & habitat",
       "title": "calculette isolation",
-      "url": "http://www.maison.com/architecture/maison-basse-consommation/quoi-construire-murs-maison-4881/"
+      "url": "http://www.maison.com/architecture/maison-basse-consommation/quoi-construire-murs-maison-4881/",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Construction & habitat",
       "title": "calculettes immobilières",
-      "url": "http://www.century21.fr/fiches/a_propos/financement/"
+      "url": "http://www.century21.fr/fiches/a_propos/financement/",
+      "check": {
+        "result": "reponse_http",
+        "status": 206,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Construction & habitat",
       "title": "Combien coûte votre eau chaude sanitaire ?",
-      "url": "http://www.ddmagazine.com/1004-eau-chaude-sanitaire-cout-de-production.html"
+      "url": "http://www.ddmagazine.com/1004-eau-chaude-sanitaire-cout-de-production.html",
+      "check": {
+        "result": "erreur_404",
+        "status": 404,
+        "method": "GET"
+      }
     },
     {
       "category": "Construction & habitat",
       "title": "Demande Valeurs Foncières",
-      "url": "https://app.dvf.etalab.gouv.fr"
+      "url": "https://app.dvf.etalab.gouv.fr",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Construction & habitat",
       "title": "format de prises",
-      "url": "http://www.worldstandards.eu/electricity/plugs-and-sockets/"
+      "url": "http://www.worldstandards.eu/electricity/plugs-and-sockets/",
+      "check": {
+        "result": "reponse_http",
+        "status": 206,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Construction & habitat",
       "title": "forum construire orientation ouvertures",
-      "url": "http://www.forumconstruire.com/construire/topic-77792.php"
+      "url": "http://www.forumconstruire.com/construire/topic-77792.php",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Construction & habitat",
       "title": "frais d'acte",
-      "url": "http://vosdroits.service-public.fr/F795.xhtml"
+      "url": "http://vosdroits.service-public.fr/F795.xhtml",
+      "check": {
+        "result": "controle_incertain",
+        "status": "error",
+        "method": "HEAD"
+      }
     },
     {
       "category": "Construction & habitat",
       "title": "IMMO DATA",
-      "url": "https://www.immo-data.fr"
+      "url": "https://www.immo-data.fr",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Construction & habitat",
       "title": "IMMO Notaires magazine",
-      "url": "https://www.magazine-des-notaires.com/archives/23/immo-notaires-telechargement-des-magazines.html"
+      "url": "https://www.magazine-des-notaires.com/archives/23/immo-notaires-telechargement-des-magazines.html",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Construction & habitat",
       "title": "KNX domotique",
-      "url": "http://www.knx.fr/"
+      "url": "http://www.knx.fr/",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Construction & habitat",
       "title": "La norme NFC 15-100",
-      "url": "http://www.electys.com/normes-labels/nfc15100.php"
+      "url": "http://www.electys.com/normes-labels/nfc15100.php",
+      "check": {
+        "result": "erreur_404",
+        "status": 404,
+        "method": "GET"
+      }
     },
     {
       "category": "Construction & habitat",
       "title": "label promotelec",
-      "url": "http://www.promotelec.com/media/document/referentiel-technique-du-Label-Performance-mars11.pdf"
+      "url": "http://www.promotelec.com/media/document/referentiel-technique-du-Label-Performance-mars11.pdf",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Construction & habitat",
       "title": "le dévelopt durable en pratique",
-      "url": "http://www.ddmagazine.com/"
+      "url": "http://www.ddmagazine.com/",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Construction & habitat",
       "title": "maison voiture zéro énergie mfc2020",
-      "url": "http://www.concept-mfc-2020.fr/"
+      "url": "http://www.concept-mfc-2020.fr/",
+      "check": {
+        "result": "redirection_autre_domaine",
+        "status": 301,
+        "method": "HEAD",
+        "destination": "www.maisons-france-confort.fr"
+      }
     },
     {
       "category": "Construction & habitat",
       "title": "maison.com",
-      "url": "http://www.maison.com"
+      "url": "http://www.maison.com",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Construction & habitat",
       "title": "Masters Vernis Ecolex",
-      "url": "https://www.betonsdecoratifs.com/vernis-beton/165-104813-masters-vernis-ecolex.html#/116-quantites_en_litre_kg-1_litre"
+      "url": "https://www.betonsdecoratifs.com/vernis-beton/165-104813-masters-vernis-ecolex.html#/116-quantites_en_litre_kg-1_litre",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Construction & habitat",
       "title": "moinsde 170.com suppression shob shon",
-      "url": "http://www.moinsde170.com/blog/suppression-shon-et-shob/"
+      "url": "http://www.moinsde170.com/blog/suppression-shon-et-shob/",
+      "check": {
+        "result": "controle_incertain",
+        "status": 403,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Construction & habitat",
       "title": "New DVF",
-      "url": "https://explore.data.gouv.fr/fr/immobilier?onglet=carte&filtre=tous"
+      "url": "https://explore.data.gouv.fr/fr/immobilier?onglet=carte&filtre=tous",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Construction & habitat",
       "title": "Norme NFC 15-100 new",
-      "url": "http://youtu.be/zScZ9Tvrx68"
+      "url": "http://youtu.be/zScZ9Tvrx68",
+      "check": {
+        "result": "redirection_autre_domaine",
+        "status": 303,
+        "method": "HEAD",
+        "destination": "www.youtube.com"
+      }
     },
     {
       "category": "Construction & habitat",
       "title": "Optima GR32",
-      "url": "http://www.isover.fr/doc/isover/ficheP/MFS_optimaMur.pdf"
+      "url": "http://www.isover.fr/doc/isover/ficheP/MFS_optimaMur.pdf",
+      "check": {
+        "result": "controle_incertain",
+        "status": 403,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Construction & habitat",
       "title": "rénovation info service",
-      "url": "http://renovation-info-service.gouv.fr/"
+      "url": "http://renovation-info-service.gouv.fr/",
+      "check": {
+        "result": "controle_incertain",
+        "status": "error",
+        "method": "HEAD"
+      }
     },
     {
       "category": "Construction & habitat",
       "title": "service public cahier des charges",
-      "url": "http://vosdroits.service-public.fr/particuliers/F2416.xhtml"
+      "url": "http://vosdroits.service-public.fr/particuliers/F2416.xhtml",
+      "check": {
+        "result": "controle_incertain",
+        "status": "error",
+        "method": "HEAD"
+      }
     },
     {
       "category": "Construction & habitat",
       "title": "Simulateur rentabilité nette",
-      "url": "https://www.mystone.fr/simulateur/"
+      "url": "https://www.mystone.fr/simulateur/",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "GET"
+      }
     },
     {
       "category": "Construction & habitat",
       "title": "télérupteur",
-      "url": "http://entraidelec.com/schema-6-Allumage-par-Boutons-Poussoirs-telerupteur.html"
+      "url": "http://entraidelec.com/schema-6-Allumage-par-Boutons-Poussoirs-telerupteur.html",
+      "check": {
+        "result": "erreur_404",
+        "status": 404,
+        "method": "GET"
+      }
     },
     {
       "category": "Construction & habitat",
       "title": "vidéo LeMoniteur.fr murs",
-      "url": "http://www.lemoniteur.fr/181-innovation-chantiers/video/767694-emission-etv-septembre-2010-sommaire"
+      "url": "http://www.lemoniteur.fr/181-innovation-chantiers/video/767694-emission-etv-septembre-2010-sommaire",
+      "check": {
+        "result": "controle_incertain",
+        "status": 403,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Culture & documentation",
       "title": "biblio gironde",
-      "url": "https://biblio.gironde.fr/index.php"
+      "url": "https://biblio.gironde.fr/index.php",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Divers & ressources",
       "title": "AeroVision — trajectoires aériennes",
-      "url": "https://trajectoires.bordeaux.aeroport.fr/appmap"
+      "url": "https://trajectoires.bordeaux.aeroport.fr/appmap",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Divers & ressources",
       "title": "aramis-asso",
-      "url": "http://www.aramis.asso.fr/"
+      "url": "http://www.aramis.asso.fr/",
+      "check": {
+        "result": "controle_incertain",
+        "status": "error",
+        "method": "HEAD"
+      }
     },
     {
       "category": "Divers & ressources",
       "title": "Calcul de pension — ressource historique",
-      "url": "http://www.minefi.gouv.fr/pensions/calculs/cadrecivil.htm"
+      "url": "http://www.minefi.gouv.fr/pensions/calculs/cadrecivil.htm",
+      "check": {
+        "result": "controle_incertain",
+        "status": "error",
+        "method": "HEAD"
+      }
     },
     {
       "category": "Divers & ressources",
       "title": "Charente maritime 2027",
-      "url": "http://espritk.eu/2027"
+      "url": "http://espritk.eu/2027",
+      "check": {
+        "result": "redirection_non_verifiee",
+        "status": 301,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Divers & ressources",
       "title": "Coach Carbone",
-      "url": "http://www.coachcarbone.org/"
+      "url": "http://www.coachcarbone.org/",
+      "check": {
+        "result": "redirection_autre_domaine",
+        "status": 301,
+        "method": "HEAD",
+        "destination": "nosgestesclimat.fr"
+      }
     },
     {
       "category": "Divers & ressources",
       "title": "confort électrique",
-      "url": "http://www.confort-electrique.fr"
+      "url": "http://www.confort-electrique.fr",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Divers & ressources",
       "title": "esprit K",
-      "url": "http://datab.be/new/"
+      "url": "http://datab.be/new/",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Divers & ressources",
       "title": "Framasoft — logiciels libres",
-      "url": "http://www.framasoft.net/"
+      "url": "http://www.framasoft.net/",
+      "check": {
+        "result": "redirection_autre_domaine",
+        "status": 301,
+        "method": "HEAD",
+        "destination": "framasoft.org"
+      }
     },
     {
       "category": "Divers & ressources",
       "title": "K1600GTL — guide communautaire",
-      "url": "http://www.k1600gtl.eu"
+      "url": "http://www.k1600gtl.eu",
+      "check": {
+        "result": "redirection_autre_domaine",
+        "status": 302,
+        "method": "HEAD",
+        "destination": "ww17.k1600gtl.eu"
+      }
     },
     {
       "category": "Divers & ressources",
       "title": "Panorama de Londres — 360Cities",
-      "url": "http://www.360cities.net/london-photo-fr.html"
+      "url": "http://www.360cities.net/london-photo-fr.html",
+      "check": {
+        "result": "reponse_http",
+        "status": 206,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Divers & ressources",
       "title": "protocole 2006",
-      "url": "http://www.sncta.fr/fic_bdd/pdf_fr_fichier/11995273400_PROTOCOLE_2007-2009.pdf"
+      "url": "http://www.sncta.fr/fic_bdd/pdf_fr_fichier/11995273400_PROTOCOLE_2007-2009.pdf",
+      "check": {
+        "result": "erreur_404",
+        "status": 404,
+        "method": "GET"
+      }
     },
     {
       "category": "Divers & ressources",
       "title": "Radar virtuel — suivi aérien",
-      "url": "http://www.radarvirtuel.com"
+      "url": "http://www.radarvirtuel.com",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Divers & ressources",
       "title": "Trajectoires",
-      "url": "https://www.bordeaux.aeroport.fr/laeroport/riverains/trajectoires"
+      "url": "https://www.bordeaux.aeroport.fr/laeroport/riverains/trajectoires",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Langues & outils",
       "title": "calculatrice",
-      "url": "http://www.la-calculatrice.com/calculatrice-en-ligne.html"
+      "url": "http://www.la-calculatrice.com/calculatrice-en-ligne.html",
+      "check": {
+        "result": "reponse_http",
+        "status": 206,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Langues & outils",
       "title": "coordonnées GPS",
-      "url": "http://www.coordonnees-gps.fr/"
+      "url": "http://www.coordonnees-gps.fr/",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Langues & outils",
       "title": "DeepL traducteur",
-      "url": "https://www.deepl.com/translator"
+      "url": "https://www.deepl.com/translator",
+      "check": {
+        "result": "reponse_http",
+        "status": 206,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Langues & outils",
       "title": "dictionnaire EN-FR",
-      "url": "http://www.wordreference.com/enfr/"
+      "url": "http://www.wordreference.com/enfr/",
+      "check": {
+        "result": "controle_incertain",
+        "status": 418,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Musique & vidéos",
       "title": "\"Hallelujah\" Jeff Buckley",
-      "url": "https://www.youtube.com/watch?v=cQG7dZUnNLs"
+      "url": "https://www.youtube.com/watch?v=cQG7dZUnNLs",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Musique & vidéos",
       "title": "\"Hallelujah\" Léonard Cohen",
-      "url": "https://youtu.be/YrLk4vdY28Q"
+      "url": "https://youtu.be/YrLk4vdY28Q",
+      "check": {
+        "result": "redirection_autre_domaine",
+        "status": 303,
+        "method": "HEAD",
+        "destination": "www.youtube.com"
+      }
     },
     {
       "category": "Musique & vidéos",
       "title": "\"Il est libre Max\" Hervé Cristiani",
-      "url": "https://www.youtube.com/watch?v=eBuTHDRD9mA"
+      "url": "https://www.youtube.com/watch?v=eBuTHDRD9mA",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Musique & vidéos",
       "title": "\"La maison bleue\" Maxime Le Forestier",
-      "url": "https://www.youtube.com/watch?v=ZP70mgXK7xc"
+      "url": "https://www.youtube.com/watch?v=ZP70mgXK7xc",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Musique & vidéos",
       "title": "\"Somewhere over the Rainbow\"",
-      "url": "https://www.youtube.com/watch?v=V1bFr2SWP1I"
+      "url": "https://www.youtube.com/watch?v=V1bFr2SWP1I",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Musique & vidéos",
       "title": "A natural woman Aretha Franklin",
-      "url": "https://www.youtube.com/watch?v=dEWuAcMWDLY"
+      "url": "https://www.youtube.com/watch?v=dEWuAcMWDLY",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Musique & vidéos",
       "title": "Angie The Rolling Stones",
-      "url": "https://www.youtube.com/watch?v=RcZn2-bGXqQ"
+      "url": "https://www.youtube.com/watch?v=RcZn2-bGXqQ",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Musique & vidéos",
       "title": "Beds are burning Midnight Oil",
-      "url": "https://www.youtube.com/watch?v=ejorQVy3m8E"
+      "url": "https://www.youtube.com/watch?v=ejorQVy3m8E",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Musique & vidéos",
       "title": "Can't take my eyes off you Frankie Valli",
-      "url": "https://www.youtube.com/watch?v=NGFToiLtXro"
+      "url": "https://www.youtube.com/watch?v=NGFToiLtXro",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Musique & vidéos",
       "title": "Carmen flashmob",
-      "url": "http://www.youtube.com/watch?v=Upu96iQH_d0"
+      "url": "http://www.youtube.com/watch?v=Upu96iQH_d0",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Musique & vidéos",
       "title": "Don't worry be happy Bobby McFerrin",
-      "url": "https://www.youtube.com/watch?v=d-diB65scQU"
+      "url": "https://www.youtube.com/watch?v=d-diB65scQU",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Musique & vidéos",
       "title": "Highway to hell AC/DC",
-      "url": "https://www.youtube.com/watch?v=gEPmA3USJdI"
+      "url": "https://www.youtube.com/watch?v=gEPmA3USJdI",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Musique & vidéos",
       "title": "In a gadda da vida Iron Butterfly",
-      "url": "https://www.youtube.com/watch?v=UIVe-rZBcm4"
+      "url": "https://www.youtube.com/watch?v=UIVe-rZBcm4",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Musique & vidéos",
       "title": "Kashmir Led Zeppelin",
-      "url": "https://www.youtube.com/watch?v=hW_WLxseq0o"
+      "url": "https://www.youtube.com/watch?v=hW_WLxseq0o",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Musique & vidéos",
       "title": "L'Hymne à l'amour Edith Piaf",
-      "url": "https://www.youtube.com/watch?v=1gTGmbA40ZQ"
+      "url": "https://www.youtube.com/watch?v=1gTGmbA40ZQ",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Musique & vidéos",
       "title": "La grange ZZ Top",
-      "url": "https://www.youtube.com/watch?v=Vppbdf-qtGU"
+      "url": "https://www.youtube.com/watch?v=Vppbdf-qtGU",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Musique & vidéos",
       "title": "Ne me quitte pas Jacques Brel",
-      "url": "https://www.youtube.com/watch?v=i2wmKcBm4Ik"
+      "url": "https://www.youtube.com/watch?v=i2wmKcBm4Ik",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Musique & vidéos",
       "title": "Oh happy day Soweto Gospel Choi",
-      "url": "https://www.youtube.com/watch?v=cLocKzC80gk"
+      "url": "https://www.youtube.com/watch?v=cLocKzC80gk",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Musique & vidéos",
       "title": "Oh happy day Whitney Houston",
-      "url": "https://www.youtube.com/watch?v=sPi_3ACGhJA"
+      "url": "https://www.youtube.com/watch?v=sPi_3ACGhJA",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Musique & vidéos",
       "title": "Opéra au bistrot",
-      "url": "http://www.youtube.com/watch?v=ncxHKUEBAXw"
+      "url": "http://www.youtube.com/watch?v=ncxHKUEBAXw",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Musique & vidéos",
       "title": "Playing for change",
-      "url": "http://youtu.be/GJtq6OmD-_Y"
+      "url": "http://youtu.be/GJtq6OmD-_Y",
+      "check": {
+        "result": "redirection_autre_domaine",
+        "status": 303,
+        "method": "HEAD",
+        "destination": "www.youtube.com"
+      }
     },
     {
       "category": "Musique & vidéos",
       "title": "Quand plus rien ne va",
-      "url": "https://www.youtube.com/watch?v=hPfxt9biE74"
+      "url": "https://www.youtube.com/watch?v=hPfxt9biE74",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Musique & vidéos",
       "title": "Stand by me around the world",
-      "url": "http://www.youtube.com/watch?v=Us-TVg40ExM"
+      "url": "http://www.youtube.com/watch?v=Us-TVg40ExM",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Musique & vidéos",
       "title": "When the saints go marching in Armstrong",
-      "url": "https://www.youtube.com/watch?v=wyLjbMBpGDA"
+      "url": "https://www.youtube.com/watch?v=wyLjbMBpGDA",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Musique & vidéos",
       "title": "Won't get fooled again The Who",
-      "url": "https://www.youtube.com/watch?v=g_SWP3qI7Rg"
+      "url": "https://www.youtube.com/watch?v=g_SWP3qI7Rg",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Musique & vidéos",
       "title": "You are not alone Michael Jackson",
-      "url": "https://www.youtube.com/watch?v=pAyKJAtDNCw"
+      "url": "https://www.youtube.com/watch?v=pAyKJAtDNCw",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Météo & environnement",
       "title": "Météo des forêts",
-      "url": "https://meteofrance.com/meteo-des-forets"
+      "url": "https://meteofrance.com/meteo-des-forets",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Météo & environnement",
       "title": "Météo-France",
-      "url": "https://meteofrance.com/"
+      "url": "https://meteofrance.com/",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Météo & environnement",
       "title": "Ventusky",
-      "url": "https://www.ventusky.com"
+      "url": "https://www.ventusky.com",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Restaurants & découvertes",
       "title": "chez Dubarry",
-      "url": "http://www.restaurant-chez-dubarry.fr/"
+      "url": "http://www.restaurant-chez-dubarry.fr/",
+      "check": {
+        "result": "controle_incertain",
+        "status": "error",
+        "method": "HEAD"
+      }
     },
     {
       "category": "Restaurants & découvertes",
       "title": "la Malénie",
-      "url": "http://lamalenie.fr"
+      "url": "http://lamalenie.fr",
+      "check": {
+        "result": "controle_incertain",
+        "status": "error",
+        "method": "HEAD"
+      }
     },
     {
       "category": "Restaurants & découvertes",
       "title": "la porte bleue au 31",
-      "url": "http://www.laportebleueau31.com"
+      "url": "http://www.laportebleueau31.com",
+      "check": {
+        "result": "controle_incertain",
+        "status": "error",
+        "method": "HEAD"
+      }
     },
     {
       "category": "Restaurants & découvertes",
       "title": "Le parlement des Graves",
-      "url": "http://www.leparlementdesgraves.fr/"
+      "url": "http://www.leparlementdesgraves.fr/",
+      "check": {
+        "result": "controle_incertain",
+        "status": "error",
+        "method": "HEAD"
+      }
     },
     {
       "category": "Restaurants & découvertes",
       "title": "Le WY (Wynery)",
-      "url": "http://www.winery.fr/restaurant-gastronomique/wy-bistronomique.asp"
+      "url": "http://www.winery.fr/restaurant-gastronomique/wy-bistronomique.asp",
+      "check": {
+        "result": "redirection_non_verifiee",
+        "status": 301,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Restaurants & découvertes",
       "title": "Les Feuilles d'Acanthe",
-      "url": "http://www.feuilles-dacanthe.fr"
+      "url": "http://www.feuilles-dacanthe.fr",
+      "check": {
+        "result": "controle_incertain",
+        "status": "error",
+        "method": "HEAD"
+      }
     },
     {
       "category": "Restaurants & découvertes",
       "title": "Nioulargue",
-      "url": "http://www.nioulargue-cafe.fr/"
+      "url": "http://www.nioulargue-cafe.fr/",
+      "check": {
+        "result": "controle_incertain",
+        "status": "error",
+        "method": "HEAD"
+      }
     },
     {
       "category": "Restaurants & découvertes",
       "title": "Suza Cabana",
-      "url": "http://pays-royonnais.icimagazine.com/annuaire/restaurants/suza-cabana-5307.html"
+      "url": "http://pays-royonnais.icimagazine.com/annuaire/restaurants/suza-cabana-5307.html",
+      "check": {
+        "result": "controle_incertain",
+        "status": "error",
+        "method": "HEAD"
+      }
     },
     {
       "category": "Restaurants & découvertes",
       "title": "u-paesolu",
-      "url": "http://u-paesolu.com/u-paesolu-sud-corse-hotel-residences-presentation.php"
+      "url": "http://u-paesolu.com/u-paesolu-sud-corse-hotel-residences-presentation.php",
+      "check": {
+        "result": "redirection_autre_domaine",
+        "status": 302,
+        "method": "HEAD",
+        "destination": "www.upaesolu.com"
+      }
     },
     {
       "category": "Santé & urgences",
       "title": "Médecins de garde",
-      "url": "http://www.conseil33.ordre.medecin.fr/content/gardes-urgences-0"
+      "url": "http://www.conseil33.ordre.medecin.fr/content/gardes-urgences-0",
+      "check": {
+        "result": "controle_incertain",
+        "status": "error",
+        "method": "HEAD"
+      }
     },
     {
       "category": "Santé & urgences",
       "title": "Pharmacies de garde",
-      "url": "http://www.3237.fr"
+      "url": "http://www.3237.fr",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Services & démarches",
       "title": "opération tranquillité vacances (OTV)",
-      "url": "https://www.service-public.fr/particuliers/vosdroits/R43241"
+      "url": "https://www.service-public.fr/particuliers/vosdroits/R43241",
+      "check": {
+        "result": "redirection_autre_domaine",
+        "status": 301,
+        "method": "HEAD",
+        "destination": "www.service-public.gouv.fr"
+      }
     },
     {
       "category": "Services & démarches",
       "title": "Papiers à conserver",
-      "url": "https://www.service-public.fr/particuliers/vosdroits/F19134"
+      "url": "https://www.service-public.fr/particuliers/vosdroits/F19134",
+      "check": {
+        "result": "redirection_autre_domaine",
+        "status": 301,
+        "method": "HEAD",
+        "destination": "www.service-public.gouv.fr"
+      }
     },
     {
       "category": "Services & démarches",
       "title": "SignaleO",
-      "url": "https://signaleo.co/"
+      "url": "https://signaleo.co/",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
     },
     {
       "category": "Web & outils",
       "title": "Mistral AI — chat",
-      "url": "https://chat.mistral.ai/chat"
+      "url": "https://chat.mistral.ai/chat",
+      "check": {
+        "result": "controle_incertain",
+        "status": 403,
+        "method": "HEAD"
+      }
     }
-  ]
+  ],
+  "checkDate": "2026-12-18"
 }

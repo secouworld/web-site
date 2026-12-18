@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Annuaire de raccourcis publics, classés par Secouworld.">
+  <meta name="description" content="Le monde de Secouworld — annuaire de raccourcis publics classés par catégorie.">
   <meta name="author" content="Secouworld">
-  <title>Secouworld — Raccourcis</title>
+  <title>Le monde de Secouworld — Raccourcis</title>
   <style>
     :root {
       color-scheme: light;
@@ -25,8 +25,8 @@
     * { box-sizing: border-box; }
     body { margin: 0; min-width: 320px; }
     a { color: inherit; }
-    button, input { font: inherit; }
-    button:focus-visible, a:focus-visible, input:focus-visible {
+    button, input, select { font: inherit; }
+    button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible {
       outline: 3px solid #f59e0b;
       outline-offset: 3px;
     }
@@ -168,6 +168,21 @@
       color: #fff;
     }
     .result-count { margin: .9rem 0; color: var(--muted); font-size: .9rem; }
+    .status-filter {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: .6rem;
+      color: #43516a;
+      font-size: .9rem;
+    }
+    #status-filter {
+      padding: .5rem .7rem;
+      border: 1px solid #cbd5e1;
+      border-radius: .5rem;
+      background: var(--surface);
+      color: var(--ink);
+    }
 
     #link-list {
       display: grid;
@@ -210,6 +225,15 @@
       color: #4a5b76;
       font-size: .72rem;
     }
+    .link-status {
+      margin: .75rem 0 0;
+      color: #59677c;
+      font-size: .78rem;
+      line-height: 1.4;
+      overflow-wrap: anywhere;
+    }
+    .link-status.attention { color: #934000; }
+    .link-status.unavailable { color: #a32020; }
     #empty-state {
       padding: 2rem 1rem;
       border: 1px dashed #b9c5d8;
@@ -247,14 +271,14 @@
   <a class="skip-link" href="#main-content">Aller aux liens</a>
   <header>
     <div class="shell header-row">
-      <a class="brand" href="./" aria-label="Secouworld, raccourcis">
+      <a class="brand" href="./" aria-label="Le monde de Secouworld, raccourcis">
         <span class="brand-mark" aria-hidden="true">S</span>
         <span>
-          <span class="brand-name">SECOUWORLD</span>
+          <span class="brand-name">LE MONDE DE SECOUWORLD</span>
           <span class="brand-subtitle">Répertoire de raccourcis</span>
         </span>
       </a>
-      <a class="home-link" href="../">Retour à Boxshelf <span aria-hidden="true">↗</span></a>
+      <a class="home-link" href="../">Retour au monde de Secouworld <span aria-hidden="true">↗</span></a>
     </div>
   </header>
 
@@ -281,6 +305,14 @@
         <button id="clear-search" type="button">Effacer la recherche</button>
       </div>
       <nav id="categories" aria-label="Filtrer par catégorie"></nav>
+      <div class="status-filter">
+        <label for="status-filter">État du contrôle</label>
+        <select id="status-filter">
+          <option value="all">Tous les liens</option>
+          <option value="responded">Réponse HTTP obtenue</option>
+          <option value="attention">À vérifier ou indisponibles</option>
+        </select>
+      </div>
     </section>
 
     <section aria-label="Résultats">
@@ -295,6 +327,7 @@
     <div class="shell">
       <p>Curateur affiché : <strong>Secouworld</strong>. Les sites externes gardent leur identité, leurs contenus et leurs conditions d’utilisation.</p>
       <p>Liens relevés le <time id="source-date"></time>; leur disponibilité peut évoluer. Les médias restent hébergés par leurs plateformes d’origine et ne sont ni copiés ni intégrés à cette page.</p>
+      <p>Contrôle technique le <time id="check-date"></time> : une réponse HTTP ne garantit ni le contenu ni la sécurité d’un site. Les redirections vers un autre domaine ne sont pas suivies automatiquement.</p>
     </div>
   </footer>
 
@@ -307,6 +340,8 @@
     const errorState = document.querySelector('#error-state');
     const clearSearch = document.querySelector('#clear-search');
     const sourceDate = document.querySelector('#source-date');
+    const checkDate = document.querySelector('#check-date');
+    const statusFilter = document.querySelector('#status-filter');
 
     let links = [];
     let activeCategory = 'Toutes';
@@ -320,6 +355,7 @@
       button.className = 'category-button';
       button.type = 'button';
       button.textContent = `${category} (${count})`;
+      button.dataset.category = category;
       button.setAttribute('aria-pressed', String(category === activeCategory));
       button.addEventListener('click', () => {
         activeCategory = category;
@@ -342,7 +378,10 @@
       const visible = links.filter((item) => {
         const categoryMatches = activeCategory === 'Toutes' || item.category === activeCategory;
         const searchMatches = !needle || normalizeSearch(`${item.title} ${item.category} ${new URL(item.url).hostname}`).includes(needle);
-        return categoryMatches && searchMatches;
+        const statusMatches = statusFilter.value === 'all' ||
+          (statusFilter.value === 'responded' && item.check.result === 'reponse_http') ||
+          (statusFilter.value === 'attention' && item.check.result !== 'reponse_http');
+        return categoryMatches && searchMatches && statusMatches;
       });
 
       linkList.replaceChildren();
@@ -372,16 +411,44 @@
         tag.className = 'tag';
         tag.textContent = item.category;
 
-        card.append(anchor, domain, tag);
+        const status = document.createElement('p');
+        status.className = 'link-status';
+        const check = item.check;
+        if (check.result === 'reponse_http') {
+          status.textContent = `Réponse HTTP ${check.status} au contrôle (${check.method}).`;
+        } else if (check.result === 'erreur_404') {
+          status.classList.add('unavailable');
+          status.textContent = 'Lien indisponible au contrôle : HTTP 404.';
+        } else if (check.result === 'redirection_autre_domaine') {
+          status.classList.add('attention');
+          status.textContent = `Attention : redirection vers ${check.destination}, non vérifiée.`;
+        } else if (check.result === 'redirection_non_verifiee') {
+          status.classList.add('attention');
+          status.textContent = 'Attention : redirection non vérifiée.';
+        } else {
+          status.classList.add('attention');
+          status.textContent = Number.isInteger(check.status)
+            ? `Contrôle incertain : HTTP ${check.status}.`
+            : 'Contrôle impossible : connexion ou résolution du nom.';
+        }
+        if (new URL(item.url).protocol === 'http:') {
+          status.classList.add('attention');
+          status.textContent += ' Adresse initiale non chiffrée (HTTP).';
+        }
+
+        card.append(anchor, domain, tag, status);
         linkList.append(card);
       }
 
       resultCount.textContent = `${visible.length} lien${visible.length === 1 ? '' : 's'} affiché${visible.length === 1 ? '' : 's'}`;
       emptyState.hidden = visible.length !== 0;
-      renderCategories();
+      for (const button of categoryNav.querySelectorAll('button')) {
+        button.setAttribute('aria-pressed', String(button.dataset.category === activeCategory));
+      }
     }
 
     searchInput.addEventListener('input', render);
+    statusFilter.addEventListener('change', render);
     clearSearch.addEventListener('click', () => {
       searchInput.value = '';
       searchInput.focus();
@@ -398,12 +465,17 @@
           typeof item.title === 'string' &&
           typeof item.category === 'string' &&
           typeof item.url === 'string' &&
-          ['http:', 'https:'].includes(new URL(item.url).protocol)
+          ['http:', 'https:'].includes(new URL(item.url).protocol) &&
+          item.check && typeof item.check.result === 'string'
         )) throw new Error('Format du catalogue invalide');
         links = data.links;
         sourceDate.dateTime = data.sourceDate;
         sourceDate.textContent = new Intl.DateTimeFormat('fr-FR', { dateStyle: 'long', timeZone: 'UTC' })
           .format(new Date(`${data.sourceDate}T00:00:00Z`));
+        checkDate.dateTime = data.checkDate;
+        checkDate.textContent = new Intl.DateTimeFormat('fr-FR', { dateStyle: 'long', timeZone: 'UTC' })
+          .format(new Date(`${data.checkDate}T00:00:00Z`));
+        renderCategories();
         render();
       })
       .catch((error) => {

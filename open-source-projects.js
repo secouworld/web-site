@@ -909,7 +909,7 @@ window.openSourceProjects = Object.freeze({
             "license": "Apache-2.0",
             "licenseUrl": "https://api.github.com/repos/gohugoio/hugo/license",
             "verifiedAt": "2026-12-17",
-            "note": "Générateur de sites statiques open source; référence de création de sites, distincte du code de Boxshelf."
+            "note": "Générateur de sites statiques open source; référence de création de sites, distincte du code du monde de Secouworld."
         }
     ],
     "pays-du-monde": [
