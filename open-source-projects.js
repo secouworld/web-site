@@ -967,7 +967,7 @@ window.repositoryStatus = Object.freeze({
         "checkedOn": "2026-12-18"
     },
     "autre-divers": {
-        "visibility": "absent",
+        "visibility": "public",
         "checkedOn": "2026-12-18"
     },
     "btp-construction": {
@@ -975,11 +975,11 @@ window.repositoryStatus = Object.freeze({
         "checkedOn": "2026-12-18"
     },
     "categorie-conseille": {
-        "visibility": "absent",
+        "visibility": "public",
         "checkedOn": "2026-12-18"
     },
     "commerce-crypto": {
-        "visibility": "absent",
+        "visibility": "public",
         "checkedOn": "2026-12-18"
     },
     "commerce-electronique": {
