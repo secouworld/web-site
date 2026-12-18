@@ -999,7 +999,7 @@ window.repositoryStatus = Object.freeze({
         "checkedOn": "2026-12-18"
     },
     "documentation-autre": {
-        "visibility": "absent",
+        "visibility": "public",
         "checkedOn": "2026-12-18"
     },
     "education-enseignement": {
@@ -1019,7 +1019,7 @@ window.repositoryStatus = Object.freeze({
         "checkedOn": "2026-12-18"
     },
     "emulation-multi": {
-        "visibility": "absent",
+        "visibility": "public",
         "checkedOn": "2026-12-18"
     },
     "emulation-neogeo": {
@@ -1123,7 +1123,7 @@ window.repositoryStatus = Object.freeze({
         "checkedOn": "2026-12-18"
     },
     "multimedia-graphisme": {
-        "visibility": "absent",
+        "visibility": "public",
         "checkedOn": "2026-12-18"
     },
     "musique-audiotheque": {
@@ -1195,7 +1195,7 @@ window.repositoryStatus = Object.freeze({
         "checkedOn": "2026-12-18"
     },
     "systeme-os": {
-        "visibility": "absent",
+        "visibility": "public",
         "checkedOn": "2026-12-18"
     },
     "tele-guide": {
