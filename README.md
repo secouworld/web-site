@@ -4,6 +4,12 @@
 📁 **Secteur :** Nouvelles catégories consolidées — Web / Site  
 🔗 **Lien :** https://github.com/secouworld/web-site
 
+## Raccourcis externes
+
+Les liens publics de `raccourcis/links.json` ont été relevés le 18 décembre 2026 à partir de la page fournie : `http://chezlesducs.free.fr/`, publiquement attribuée à Frank DUCOURNEAU. Secouworld est le nom de présentation et le curateur de cette sélection; la page ne reprend pas la mise en page, les images, les vidéos ni les textes développés du site source et ne revendique pas leur création.
+
+Les liens personnels (comptes, documents partagés, pages d’administration, coordonnées ou données de santé), les URL temporaires/signées, les redirections de paiement, les sites de téléchargement à risque et les pages internes propres au site source ont été écartés. Les vidéos restent de simples liens externes, sans intégration ni copie. Les destinations sont gérées par des tiers et leur disponibilité ou leurs conditions peuvent changer.
+
 ## Description
 
 Portail statique Boxshelf permettant d’explorer les projets Secouworld par catégorie et de consulter des références open source.
@@ -16,10 +22,12 @@ Portail statique Boxshelf permettant d’explorer les projets Secouworld par cat
 - Références open source affichées au clic pour les grandes catégories et les 71 rubriques détaillées, avec licence, date de vérification et liens officiels.
 - Références et sources de vérification consignées dans `open-source-projects.tsv`; les données utilisées par la page sont dans `open-source-projects.js`.
 - Les rubriques sans projet dédié vérifié signalent explicitement cette limite; une référence voisine n’est pas présentée comme une solution spécialisée.
+- Le répertoire `raccourcis/` présente 139 redirections externes dans 12 catégories filtrables, sous la marque Secouworld; il n’intègre aucun panier, commande ou lien de paiement.
 
 ## Structure
 
 - `index.html` : application Boxshelf.
+- `raccourcis/index.html` et `raccourcis/links.json` : répertoire de raccourcis, avec recherche et filtres locaux.
 - `open-source-projects.js` : données de référence utilisées par les modales.
 - `open-source-projects.tsv` : manifeste des projets, licences et sources.
 - `docs/NAVIGATION.md` : recherche, liens externes et limites du portail.

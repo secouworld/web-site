@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Annuaire de raccourcis publics, classés par Secouworld.">
+  <meta name="author" content="Secouworld">
+  <title>Secouworld — Raccourcis</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      color: #172033;
+      background: #f4f7fb;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+      --ink: #172033;
+      --muted: #64748b;
+      --line: #dce4ef;
+      --brand: #155eef;
+      --brand-dark: #1048ba;
+      --surface: #fff;
+    }
+
+    * { box-sizing: border-box; }
+    body { margin: 0; min-width: 320px; }
+    a { color: inherit; }
+    button, input { font: inherit; }
+    button:focus-visible, a:focus-visible, input:focus-visible {
+      outline: 3px solid #f59e0b;
+      outline-offset: 3px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: 1rem;
+      top: -4rem;
+      z-index: 5;
+      padding: .7rem 1rem;
+      background: var(--surface);
+      border-radius: .5rem;
+    }
+    .skip-link:focus { top: 1rem; }
+
+    .shell { width: min(1120px, calc(100% - 2rem)); margin: 0 auto; }
+    header {
+      background: #101b32;
+      color: #fff;
+      padding: 1.1rem 0;
+      box-shadow: 0 4px 20px #10203a20;
+    }
+    .header-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .brand { display: flex; align-items: center; gap: .75rem; text-decoration: none; }
+    .brand-mark {
+      display: grid;
+      width: 2.7rem;
+      height: 2.7rem;
+      place-items: center;
+      border-radius: .8rem;
+      color: #fff;
+      background: linear-gradient(135deg, #155eef, #12b8a6);
+      font-weight: 800;
+      letter-spacing: .04em;
+    }
+    .brand-name { display: block; font-size: .82rem; font-weight: 800; letter-spacing: .13em; }
+    .brand-subtitle { display: block; margin-top: .15rem; color: #b7c8e8; font-size: .75rem; }
+    .home-link {
+      color: #dce8ff;
+      font-size: .9rem;
+      text-decoration: none;
+    }
+    .home-link:hover { color: #fff; text-decoration: underline; }
+
+    main { padding: 2.5rem 0 3rem; }
+    .intro { max-width: 760px; margin-bottom: 1.7rem; }
+    .eyebrow {
+      color: var(--brand);
+      font-size: .76rem;
+      font-weight: 800;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    h1 { margin: .45rem 0 .7rem; font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.05; }
+    .lede { max-width: 680px; margin: 0; color: #43516a; line-height: 1.65; }
+
+    .notice {
+      margin: 1.4rem 0 1.6rem;
+      padding: .9rem 1rem;
+      border: 1px solid #c8d8f3;
+      border-left: 4px solid var(--brand);
+      border-radius: .65rem;
+      background: #edf4ff;
+      color: #30425f;
+      font-size: .9rem;
+      line-height: 1.55;
+    }
+
+    .tools {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: .75rem;
+      align-items: center;
+    }
+    .search-wrap { position: relative; }
+    .search-wrap label {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+    #search {
+      width: 100%;
+      min-height: 3rem;
+      padding: .75rem 1rem .75rem 2.8rem;
+      border: 1px solid #cbd5e1;
+      border-radius: .7rem;
+      background: var(--surface);
+      color: var(--ink);
+    }
+    .search-icon {
+      position: absolute;
+      left: 1rem;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--muted);
+      pointer-events: none;
+    }
+    #clear-search {
+      min-height: 3rem;
+      padding: .65rem 1rem;
+      border: 1px solid #cbd5e1;
+      border-radius: .7rem;
+      background: var(--surface);
+      color: #34425b;
+      cursor: pointer;
+    }
+    #clear-search:hover { border-color: var(--brand); color: var(--brand-dark); }
+
+    #categories {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .5rem;
+      margin: 1.1rem 0 1rem;
+    }
+    .category-button {
+      padding: .55rem .85rem;
+      border: 1px solid #d5deeb;
+      border-radius: 999px;
+      background: var(--surface);
+      color: #34425b;
+      cursor: pointer;
+      font-size: .86rem;
+    }
+    .category-button:hover { border-color: #9ab6ef; }
+    .category-button[aria-pressed="true"] {
+      border-color: var(--brand);
+      background: var(--brand);
+      color: #fff;
+    }
+    .result-count { margin: .9rem 0; color: var(--muted); font-size: .9rem; }
+
+    #link-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
+      gap: .85rem;
+    }
+    .link-card {
+      min-width: 0;
+      padding: 1rem;
+      border: 1px solid var(--line);
+      border-radius: .8rem;
+      background: var(--surface);
+      box-shadow: 0 2px 8px #10203a08;
+      transition: border-color .15s ease, box-shadow .15s ease, transform .15s ease;
+    }
+    .link-card:hover {
+      transform: translateY(-2px);
+      border-color: #a7bee9;
+      box-shadow: 0 8px 20px #10203a12;
+    }
+    .link-card a {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: .75rem;
+      color: var(--ink);
+      font-weight: 700;
+      line-height: 1.4;
+      text-decoration: none;
+      overflow-wrap: anywhere;
+    }
+    .link-card a:hover { color: var(--brand-dark); }
+    .external-mark { flex: 0 0 auto; color: var(--brand); }
+    .domain { margin: .4rem 0 .8rem; color: var(--muted); font-size: .8rem; overflow-wrap: anywhere; }
+    .tag {
+      display: inline-block;
+      padding: .27rem .5rem;
+      border-radius: .4rem;
+      background: #eef3fb;
+      color: #4a5b76;
+      font-size: .72rem;
+    }
+    #empty-state {
+      padding: 2rem 1rem;
+      border: 1px dashed #b9c5d8;
+      border-radius: .8rem;
+      color: var(--muted);
+      text-align: center;
+    }
+    #error-state {
+      padding: 1rem;
+      border: 1px solid #f2b8b5;
+      border-radius: .7rem;
+      background: #fff3f2;
+      color: #922b24;
+    }
+
+    footer {
+      padding: 1.2rem 0 1.8rem;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: .82rem;
+      line-height: 1.6;
+    }
+    footer p { margin: .3rem 0; }
+
+    @media (max-width: 560px) {
+      .shell { width: min(100% - 1.2rem, 1120px); }
+      main { padding-top: 1.8rem; }
+      .tools { grid-template-columns: 1fr; }
+      #clear-search { justify-self: start; }
+      .home-link { font-size: .8rem; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Aller aux liens</a>
+  <header>
+    <div class="shell header-row">
+      <a class="brand" href="./" aria-label="Secouworld, raccourcis">
+        <span class="brand-mark" aria-hidden="true">S</span>
+        <span>
+          <span class="brand-name">SECOUWORLD</span>
+          <span class="brand-subtitle">Répertoire de raccourcis</span>
+        </span>
+      </a>
+      <a class="home-link" href="../">Retour à Boxshelf <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main class="shell" id="main-content">
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow">Liens classés par thème</p>
+      <h1 id="page-title">Mes raccourcis</h1>
+      <p class="lede">Un accès rapide aux sites et ressources externes, regroupés par catégorie. Sélectionnez un lien pour ouvrir directement le site concerné dans un nouvel onglet.</p>
+    </section>
+
+    <p class="notice">
+      Cette page ne traite aucun paiement et ne contient aucun lien direct vers un panier, une commande ou une page de paiement.
+      Certains sites externes peuvent proposer leurs propres services payants; vous quittez Secouworld en ouvrant un lien.
+      Aucun compte personnel, donnée de santé, adresse privée ou lien de téléchargement douteux n’est repris ici.
+    </p>
+
+    <section aria-label="Recherche et filtres">
+      <div class="tools">
+        <div class="search-wrap">
+          <label for="search">Rechercher un raccourci</label>
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input id="search" type="search" autocomplete="off" placeholder="Rechercher un site, un thème ou un domaine…">
+        </div>
+        <button id="clear-search" type="button">Effacer la recherche</button>
+      </div>
+      <nav id="categories" aria-label="Filtrer par catégorie"></nav>
+    </section>
+
+    <section aria-label="Résultats">
+      <p id="result-count" class="result-count" aria-live="polite"></p>
+      <div id="link-list"></div>
+      <p id="empty-state" hidden>Aucun raccourci ne correspond à cette recherche.</p>
+      <p id="error-state" role="alert" hidden>Le répertoire n’a pas pu être chargé. Rechargez la page ou vérifiez que le fichier links.json est présent.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="shell">
+      <p>Curateur affiché : <strong>Secouworld</strong>. Les sites externes gardent leur identité, leurs contenus et leurs conditions d’utilisation.</p>
+      <p>Liens relevés le <time id="source-date"></time>; leur disponibilité peut évoluer. Les médias restent hébergés par leurs plateformes d’origine et ne sont ni copiés ni intégrés à cette page.</p>
+    </div>
+  </footer>
+
+  <script>
+    const searchInput = document.querySelector('#search');
+    const categoryNav = document.querySelector('#categories');
+    const linkList = document.querySelector('#link-list');
+    const resultCount = document.querySelector('#result-count');
+    const emptyState = document.querySelector('#empty-state');
+    const errorState = document.querySelector('#error-state');
+    const clearSearch = document.querySelector('#clear-search');
+    const sourceDate = document.querySelector('#source-date');
+
+    let links = [];
+    let activeCategory = 'Toutes';
+
+    function normalizeSearch(value) {
+      return value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLocaleLowerCase('fr');
+    }
+
+    function makeCategoryButton(category, count) {
+      const button = document.createElement('button');
+      button.className = 'category-button';
+      button.type = 'button';
+      button.textContent = `${category} (${count})`;
+      button.setAttribute('aria-pressed', String(category === activeCategory));
+      button.addEventListener('click', () => {
+        activeCategory = category;
+        render();
+      });
+      return button;
+    }
+
+    function renderCategories() {
+      const counts = new Map();
+      for (const link of links) counts.set(link.category, (counts.get(link.category) || 0) + 1);
+      categoryNav.replaceChildren(makeCategoryButton('Toutes', links.length));
+      for (const category of [...counts.keys()].sort((a, b) => a.localeCompare(b, 'fr'))) {
+        categoryNav.append(makeCategoryButton(category, counts.get(category)));
+      }
+    }
+
+    function render() {
+      const needle = normalizeSearch(searchInput.value.trim());
+      const visible = links.filter((item) => {
+        const categoryMatches = activeCategory === 'Toutes' || item.category === activeCategory;
+        const searchMatches = !needle || normalizeSearch(`${item.title} ${item.category} ${new URL(item.url).hostname}`).includes(needle);
+        return categoryMatches && searchMatches;
+      });
+
+      linkList.replaceChildren();
+      for (const item of visible) {
+        const card = document.createElement('article');
+        card.className = 'link-card';
+
+        const anchor = document.createElement('a');
+        anchor.href = item.url;
+        anchor.target = '_blank';
+        anchor.rel = 'noopener noreferrer';
+        anchor.setAttribute('aria-label', `Ouvrir ${item.title} sur ${new URL(item.url).hostname}, nouvel onglet`);
+
+        const title = document.createElement('span');
+        title.textContent = item.title;
+        const mark = document.createElement('span');
+        mark.className = 'external-mark';
+        mark.setAttribute('aria-hidden', 'true');
+        mark.textContent = '↗';
+        anchor.append(title, mark);
+
+        const domain = document.createElement('p');
+        domain.className = 'domain';
+        domain.textContent = new URL(item.url).hostname;
+
+        const tag = document.createElement('span');
+        tag.className = 'tag';
+        tag.textContent = item.category;
+
+        card.append(anchor, domain, tag);
+        linkList.append(card);
+      }
+
+      resultCount.textContent = `${visible.length} lien${visible.length === 1 ? '' : 's'} affiché${visible.length === 1 ? '' : 's'}`;
+      emptyState.hidden = visible.length !== 0;
+      renderCategories();
+    }
+
+    searchInput.addEventListener('input', render);
+    clearSearch.addEventListener('click', () => {
+      searchInput.value = '';
+      searchInput.focus();
+      render();
+    });
+
+    fetch('./links.json')
+      .then((response) => {
+        if (!response.ok) throw new Error(`Chargement du catalogue : HTTP ${response.status}`);
+        return response.json();
+      })
+      .then((data) => {
+        if (!Array.isArray(data.links) || !data.links.every((item) =>
+          typeof item.title === 'string' &&
+          typeof item.category === 'string' &&
+          typeof item.url === 'string' &&
+          ['http:', 'https:'].includes(new URL(item.url).protocol)
+        )) throw new Error('Format du catalogue invalide');
+        links = data.links;
+        sourceDate.dateTime = data.sourceDate;
+        sourceDate.textContent = new Intl.DateTimeFormat('fr-FR', { dateStyle: 'long', timeZone: 'UTC' })
+          .format(new Date(`${data.sourceDate}T00:00:00Z`));
+        render();
+      })
+      .catch((error) => {
+        console.error(error);
+        errorState.hidden = false;
+        resultCount.textContent = 'Catalogue indisponible';
+      });
+  </script>
+</body>
+</html>

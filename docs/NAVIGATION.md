@@ -9,3 +9,9 @@ Ouvrir une boîte de l’étagère avec la souris, le clavier ou le geste tactil
 Les références open source restent séparées : leurs liens mènent aux projets et licences indiqués dans le manifeste. Chaque sous-catégorie dispose aussi d’un lien **Découvrir des produits sur Alibaba**. Il ouvre dans un nouvel onglet une recherche Alibaba dont les termes viennent du nom et de la description de la sous-catégorie. Il s’agit d’une recherche textuelle, pas d’une catégorie Alibaba certifiée ni d’une recommandation de vendeur ou de produit.
 
 Le navigateur quitte Boxshelf lorsqu’il ouvre ce lien. Boxshelf ne copie pas le catalogue Alibaba, ne suit pas les visiteurs, ne transmet pas de demande, ne contacte pas de fournisseur et ne gère ni vente, commande ou paiement. Les résultats, disponibilités, prix, vendeurs, conformité et conditions sont déterminés par Alibaba et doivent être vérifiés par la personne qui visite son site. Une protection anti-robot ou une connexion peut empêcher l’affichage direct des résultats.
+
+## Répertoire de raccourcis Secouworld
+
+Le lien **Mes raccourcis** ouvre `raccourcis/`, un annuaire statique de 139 liens dans 12 catégories, à recherche et filtres par catégorie. Chaque carte ouvre une destination externe dans un nouvel onglet; la page ne collecte pas de saisie, n’utilise aucun suivi et ne traite aucun paiement. Les éventuels produits et services payants sont proposés par les sites tiers, qui définissent leurs propres conditions.
+
+Le catalogue a été établi à partir de la page publique fournie le 18 décembre 2026. La sélection exclut les connexions et documents personnels, les pages d’administration, les données de santé ou de localisation, les URL temporaires/signées, les pages de paiement et les liens de téléchargement à risque. Les médias ne sont pas copiés ni intégrés. Les destinations ne sont pas garanties : elles peuvent avoir changé ou être indisponibles.
