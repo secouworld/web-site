@@ -437,6 +437,18 @@
         }
 
         card.append(anchor, domain, tag, status);
+        if (item.archiveUrl) {
+          const archiveNote = document.createElement('p');
+          archiveNote.className = 'link-status attention';
+          archiveNote.textContent = `Archive du ${item.archiveDate} : contenu historique, informations potentiellement périmées.`;
+          const archive = document.createElement('a');
+          archive.href = item.archiveUrl;
+          archive.target = '_blank';
+          archive.rel = 'noopener noreferrer';
+          archive.textContent = 'Consulter la copie archivée (Internet Archive) ↗';
+          archive.setAttribute('aria-label', `Consulter l'archive de ${item.title}, nouvel onglet`);
+          card.append(archiveNote, archive);
+        }
         if (item.originalUrl) {
           const provenance = document.createElement('p');
           provenance.className = 'link-status';
@@ -478,6 +490,12 @@
           typeof item.category === 'string' &&
           typeof item.url === 'string' &&
           ['http:', 'https:'].includes(new URL(item.url).protocol) &&
+          (!item.archiveUrl || (
+            typeof item.archiveUrl === 'string' &&
+            new URL(item.archiveUrl).protocol === 'https:' &&
+            new URL(item.archiveUrl).hostname === 'web.archive.org' &&
+            typeof item.archiveDate === 'string'
+          )) &&
           item.check && typeof item.check.result === 'string'
         )) throw new Error('Format du catalogue invalide');
         links = data.links;

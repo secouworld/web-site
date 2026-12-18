@@ -14,6 +14,8 @@ Le 18 décembre 2026, un contrôle HTTP automatisé a obtenu 92 réponses 2xx, c
 
 Les trois ressources ajoutées directement par recherche sont France Rénov’, Promotelec (normes électriques) et Biobric (construction en terre cuite). Les deux dernières sont des ressources voisines de liens indisponibles, pas des copies ni des remplacements garantis des pages initiales. Leurs contenus et conditions restent ceux de leurs éditeurs; seules les adresses et de courts intitulés sont repris.
 
+Trois liens indisponibles proposent également une copie consultable sur Internet Archive : remorque porte-moto (2015), BGV Thermo+ (2012) et coût de l'eau chaude (2011). Les adresses d'origine et leur état restent visibles. Ces archives sont historiques : prix, produits, normes et recommandations ont pu changer; elles ne constituent pas des sources d'information actuelles.
+
 ## Description
 
 Le monde de Secouworld est un portail statique permettant d’explorer les projets Secouworld par catégorie et de consulter des références open source.

@@ -186,6 +186,8 @@
       "category": "Auto & mobilité",
       "title": "remorque porte-moto",
       "url": "http://type-top-remorques.fr/fiche-22-porte-motos-rgw-500-et-rgw-600.html",
+      "archiveUrl": "https://web.archive.org/web/20150224225026/http://type-top-remorques.fr/fiche-22-porte-motos-rgw-500-et-rgw-600.html",
+      "archiveDate": "2015-02-24",
       "check": {
         "result": "erreur_404",
         "status": 404,
@@ -468,6 +470,8 @@
       "category": "Construction & habitat",
       "title": "Bouyer Leroux thermo+",
       "url": "http://www.bouyer-leroux.com/web2/p220_bgv-thermo-.html",
+      "archiveUrl": "https://web.archive.org/web/20120118065517/http://www.bouyer-leroux.com:80/web2/p220_bgv-thermo-.html",
+      "archiveDate": "2012-01-18",
       "check": {
         "result": "erreur_404",
         "status": 404,
@@ -558,6 +562,8 @@
       "category": "Construction & habitat",
       "title": "Combien coûte votre eau chaude sanitaire ?",
       "url": "http://www.ddmagazine.com/1004-eau-chaude-sanitaire-cout-de-production.html",
+      "archiveUrl": "https://web.archive.org/web/20110811050149/http://www.ddmagazine.com:80/1004-eau-chaude-sanitaire-cout-de-production.html",
+      "archiveDate": "2011-08-11",
       "check": {
         "result": "erreur_404",
         "status": 404,
