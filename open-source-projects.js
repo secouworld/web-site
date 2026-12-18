@@ -983,7 +983,7 @@ window.repositoryStatus = Object.freeze({
         "checkedOn": "2026-12-18"
     },
     "commerce-electronique": {
-        "visibility": "absent",
+        "visibility": "public",
         "checkedOn": "2026-12-18"
     },
     "commerce-vente": {
@@ -995,7 +995,7 @@ window.repositoryStatus = Object.freeze({
         "checkedOn": "2026-12-18"
     },
     "crypto-etf": {
-        "visibility": "absent",
+        "visibility": "public",
         "checkedOn": "2026-12-18"
     },
     "documentation-autre": {
@@ -1067,7 +1067,7 @@ window.repositoryStatus = Object.freeze({
         "checkedOn": "2026-12-18"
     },
     "hardware-electronique": {
-        "visibility": "absent",
+        "visibility": "public",
         "checkedOn": "2026-12-18"
     },
     "hotellerie-restauration-tourisme": {
