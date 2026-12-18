@@ -951,15 +951,15 @@ window.repositoryStatus = Object.freeze({
         "checkedOn": "2026-12-18"
     },
     "apps-android": {
-        "visibility": "absent",
+        "visibility": "public",
         "checkedOn": "2026-12-18"
     },
     "apps-android-pc": {
-        "visibility": "absent",
+        "visibility": "public",
         "checkedOn": "2026-12-18"
     },
     "apps-pc": {
-        "visibility": "absent",
+        "visibility": "public",
         "checkedOn": "2026-12-18"
     },
     "artisanat-metiers-art": {
@@ -1047,15 +1047,15 @@ window.repositoryStatus = Object.freeze({
         "checkedOn": "2026-12-18"
     },
     "espace-astronomie": {
-        "visibility": "absent",
+        "visibility": "public",
         "checkedOn": "2026-12-18"
     },
     "espace-occultisme": {
-        "visibility": "absent",
+        "visibility": "public",
         "checkedOn": "2026-12-18"
     },
     "films-videos": {
-        "visibility": "absent",
+        "visibility": "public",
         "checkedOn": "2026-12-18"
     },
     "films-videotheque": {
@@ -1099,11 +1099,11 @@ window.repositoryStatus = Object.freeze({
         "checkedOn": "2026-12-18"
     },
     "livres-bibliotheque": {
-        "visibility": "absent",
+        "visibility": "public",
         "checkedOn": "2026-12-18"
     },
     "livres-musique": {
-        "visibility": "absent",
+        "visibility": "public",
         "checkedOn": "2026-12-18"
     },
     "maritime-fluvial": {
@@ -1127,11 +1127,11 @@ window.repositoryStatus = Object.freeze({
         "checkedOn": "2026-12-18"
     },
     "musique-audiotheque": {
-        "visibility": "absent",
+        "visibility": "public",
         "checkedOn": "2026-12-18"
     },
     "occulte-esoterisme": {
-        "visibility": "absent",
+        "visibility": "public",
         "checkedOn": "2026-12-18"
     },
     "outils-scripts": {
@@ -1147,7 +1147,7 @@ window.repositoryStatus = Object.freeze({
         "checkedOn": "2026-12-18"
     },
     "radio-webradio": {
-        "visibility": "absent",
+        "visibility": "public",
         "checkedOn": "2026-12-18"
     },
     "recherche-science": {
@@ -1155,7 +1155,7 @@ window.repositoryStatus = Object.freeze({
         "checkedOn": "2026-12-18"
     },
     "recherche-veille": {
-        "visibility": "absent",
+        "visibility": "public",
         "checkedOn": "2026-12-18"
     },
     "religion-spiritualite": {
@@ -1163,7 +1163,7 @@ window.repositoryStatus = Object.freeze({
         "checkedOn": "2026-12-18"
     },
     "reseaux-sociaux": {
-        "visibility": "absent",
+        "visibility": "public",
         "checkedOn": "2026-12-18"
     },
     "rh-recrutement": {
@@ -1187,7 +1187,7 @@ window.repositoryStatus = Object.freeze({
         "checkedOn": "2026-12-18"
     },
     "sites-web": {
-        "visibility": "absent",
+        "visibility": "public",
         "checkedOn": "2026-12-18"
     },
     "sport-loisir": {
@@ -1199,11 +1199,11 @@ window.repositoryStatus = Object.freeze({
         "checkedOn": "2026-12-18"
     },
     "tele-guide": {
-        "visibility": "absent",
+        "visibility": "public",
         "checkedOn": "2026-12-18"
     },
     "tele-radio": {
-        "visibility": "absent",
+        "visibility": "public",
         "checkedOn": "2026-12-18"
     },
     "telechargement": {
