@@ -1059,7 +1059,7 @@ window.repositoryStatus = Object.freeze({
         "checkedOn": "2026-12-18"
     },
     "films-videotheque": {
-        "visibility": "absent",
+        "visibility": "public",
         "checkedOn": "2026-12-18"
     },
     "finance-compta": {
@@ -1207,7 +1207,7 @@ window.repositoryStatus = Object.freeze({
         "checkedOn": "2026-12-18"
     },
     "telechargement": {
-        "visibility": "absent",
+        "visibility": "public",
         "checkedOn": "2026-12-18"
     },
     "transport-logistique": {
@@ -1215,7 +1215,7 @@ window.repositoryStatus = Object.freeze({
         "checkedOn": "2026-12-18"
     },
     "videos-platforme": {
-        "visibility": "absent",
+        "visibility": "public",
         "checkedOn": "2026-12-18"
     },
     "web-site": {
