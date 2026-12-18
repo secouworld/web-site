@@ -443,6 +443,12 @@
           provenance.textContent = `Adresse initiale : ${item.originalUrl}`;
           card.append(provenance);
         }
+        if (item.originalTitle) {
+          const previousTitle = document.createElement('p');
+          previousTitle.className = 'link-status';
+          previousTitle.textContent = `Ancien intitulé : ${item.originalTitle}`;
+          card.append(previousTitle);
+        }
         linkList.append(card);
       }
 

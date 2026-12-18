@@ -476,6 +476,16 @@
     },
     {
       "category": "Construction & habitat",
+      "title": "Biobric — solutions de construction en terre cuite",
+      "url": "https://www.bouyer-leroux.com/biobric",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
+    },
+    {
+      "category": "Construction & habitat",
       "title": "béton ciré",
       "url": "http://www.d2d.fr/video-de-coulage-bc.html",
       "check": {
@@ -585,14 +595,16 @@
       }
     },
     {
-      "category": "Construction & habitat",
-      "title": "frais d'acte",
-      "url": "http://vosdroits.service-public.fr/F795.xhtml",
+      "category": "Services & démarches",
+      "title": "Tarifs des notaires en matière de succession",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F795",
       "check": {
-        "result": "controle_incertain",
-        "status": "error",
+        "result": "reponse_http",
+        "status": 200,
         "method": "HEAD"
-      }
+      },
+      "originalUrl": "http://vosdroits.service-public.fr/F795.xhtml",
+      "originalTitle": "frais d'acte"
     },
     {
       "category": "Construction & habitat",
@@ -632,6 +644,26 @@
         "result": "erreur_404",
         "status": 404,
         "method": "GET"
+      }
+    },
+    {
+      "category": "Construction & habitat",
+      "title": "Normes électriques — informations Promotelec",
+      "url": "https://www.promotelec.com/theme/normes-electriques/",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
+      }
+    },
+    {
+      "category": "Construction & habitat",
+      "title": "France Rénov’ — conseil pour la rénovation de l’habitat",
+      "url": "https://france-renov.gouv.fr/",
+      "check": {
+        "result": "reponse_http",
+        "status": 200,
+        "method": "HEAD"
       }
     },
     {
@@ -738,13 +770,15 @@
     },
     {
       "category": "Construction & habitat",
-      "title": "service public cahier des charges",
-      "url": "http://vosdroits.service-public.fr/particuliers/F2416.xhtml",
+      "title": "Transformer un local professionnel ou commercial en logement",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2416",
       "check": {
-        "result": "controle_incertain",
-        "status": "error",
+        "result": "reponse_http",
+        "status": 200,
         "method": "HEAD"
-      }
+      },
+      "originalUrl": "http://vosdroits.service-public.fr/particuliers/F2416.xhtml",
+      "originalTitle": "service public cahier des charges"
     },
     {
       "category": "Construction & habitat",
